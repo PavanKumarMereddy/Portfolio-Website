@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "background": "#f8f9ff",
+          "on-primary": "#ffffff",
+          "outline": "#747687",
+          "on-secondary-fixed-variant": "#5a00c6",
+          "on-secondary-fixed": "#25005a",
+          "primary-fixed": "#dde1ff",
+          "on-error": "#ffffff",
+          "on-tertiary-container": "#8fffc9",
+          "primary-container": "#2f5aef",
+          "on-surface-variant": "#434655",
+          "secondary-container": "#8a4cfc",
+          "surface": "#f8f9ff",
+          "on-tertiary-fixed": "#002113",
+          "secondary": "#712ae2",
+          "on-surface": "#0b1c30",
+          "on-primary-container": "#e7e8ff",
+          "surface-container-high": "#dce9ff",
+          "tertiary": "#005d3e",
+          "on-primary-fixed-variant": "#0036bb",
+          "surface-bright": "#f8f9ff",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-fixed": "#6ffbbe",
+          "on-error-container": "#93000a",
+          "inverse-on-surface": "#eaf1ff",
+          "error": "#ba1a1a",
+          "primary-fixed-dim": "#b8c4ff",
+          "on-tertiary-fixed-variant": "#005236",
+          "secondary-fixed": "#eaddff",
+          "error-container": "#ffdad6",
+          "on-background": "#0b1c30",
+          "tertiary-fixed-dim": "#4edea3",
+          "on-secondary-container": "#fffbff",
+          "on-primary-fixed": "#001454",
+          "primary": "#003fd3",
+          "on-secondary": "#ffffff",
+          "surface-container": "#e5eeff",
+          "surface-tint": "#1e4ee4",
+          "inverse-surface": "#213145",
+          "on-tertiary": "#ffffff",
+          "tertiary-container": "#007852",
+          "inverse-primary": "#b8c4ff",
+          "surface-container-highest": "#d3e4fe",
+          "secondary-fixed-dim": "#d2bbff",
+          "surface-dim": "#cbdbf5",
+          "surface-container-low": "#eff4ff",
+          "outline-variant": "#c4c5d8",
+          "surface-variant": "#d3e4fe"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1rem",
+          "gutter-desktop": "1.5rem",
+          "space-3xl": "3rem",
+          "space-sm": "0.5rem",
+          "space-xxs": "0.125rem",
+          "space-xs": "0.25rem",
+          "space-lg": "1rem",
+          "space-xl": "1.5rem",
+          "margin-desktop": "2rem",
+          "space-2xl": "2rem",
+          "gutter": "1rem",
+          "space-md": "0.75rem"
+        },
+        "fontFamily": {
+          "headline-lg": [
+            "Inter"
+          ],
+          "label-caps": [
+            "Inter"
+          ],
+          "mono-sm": [
+            "JetBrains Mono"
+          ],
+          "title-sm": [
+            "Inter"
+          ],
+          "headline-xl": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "display-lg": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "mono-data": [
+            "JetBrains Mono"
+          ]
+        },
+        "fontSize": {
+          "headline-lg": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-caps": [
+            "11px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "600"
+            }
+          ],
+          "mono-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "500"
+            }
+          ],
+          "title-sm": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "15px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl-mobile": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-md": [
+            "13px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "mono-data": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col shadow-[0_1px_8px_rgba(15,23,42,0.04)]"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Molecular Logo Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WNlMEEhJIVMNuW6aNGguHVXXj8D6JBWU89pyP8TvDAWmb1CQF4QalYys4z_ykO-cb6x_kdFIMMs7-WL6utOTSWegxEKnjFUroe1xko9FdIANJYyzKkmpjCOCK-OIbK-kVjNyfVgQFrsiJtmUYNP9jHUFsSKySgzCOrup3ecxv8Mc0RnQ8XS6lOkh9tr9MoVCEQwa_uG9UGV2eLd_ziG0Byp4NJ8tah6thW7NtCSS5wtKaEP4ElHanZAYHF"><div class="flex flex-col min-w-0"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">Molecular</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">by Centella</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs font-mono-sm text-mono-sm text-on-surface-variant uppercase tracking-wider">Platform</div></div><nav class="flex-1 px-space-sm flex flex-col gap-space-xxs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="projects" href="#"><span class="material-symbols-outlined text-[20px]">folder_open</span><span class="font-body-md text-body-md">Projects</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="simulations" href="#"><span class="material-symbols-outlined text-[20px]">biotech</span><span class="font-body-md text-body-md">Simulations</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="trajectory-analysis" href="#"><span class="material-symbols-outlined text-[20px]">hub</span><span class="font-body-md text-body-md">Trajectories</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="binding-affinity" href="#"><span class="material-symbols-outlined text-[20px]">scatter_plot</span><span class="font-body-md text-body-md">Binding Affinity</span></a></nav><div class="p-space-md bg-surface-container-lowest"><div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span><span class="font-label-caps text-label-caps text-on-surface uppercase">H100 Grid</span></div><div class="font-mono-sm text-mono-sm text-on-surface-variant">48 / 64 Nodes Active</div><div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden mt-space-xxs"><div class="bg-primary-container h-full w-3/4 rounded-full"></div></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><img alt="Molecular Logo Mark" class="h-8 w-auto object-contain hidden" src="https://lh3.googleusercontent.com/aida/AEtjO1WNlMEEhJIVMNuW6aNGguHVXXj8D6JBWU89pyP8TvDAWmb1CQF4QalYys4z_ykO-cb6x_kdFIMMs7-WL6utOTSWegxEKnjFUroe1xko9FdIANJYyzKkmpjCOCK-OIbK-kVjNyfVgQFrsiJtmUYNP9jHUFsSKySgzCOrup3ecxv8Mc0RnQ8XS6lOkh9tr9MoVCEQwa_uG9UGV2eLd_ziG0Byp4NJ8tah6thW7NtCSS5wtKaEP4ElHanZAYHF"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span><input class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm pl-9 pr-space-md py-space-sm rounded-lg focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="Search PDB code, simulation run, trajectory ID (e.g. 7KRR, sim_402)..." type="text"></div><div class="hidden xl:flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface"><span class="w-2 h-2 rounded-full bg-tertiary"></span></div></div><div class="flex items-center gap-space-lg"><nav class="flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="documentation" href="#">Documentation</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="compute-cluster" href="#">Infrastructure</a></nav><div class="h-5 w-px bg-surface-container-highest"></div><button aria-label="Notifications" class="relative p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-0.5 right-0.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-space-md pl-space-xs"><div class="flex flex-col text-right hidden lg:flex"><span class="font-body-md text-body-md font-semibold text-on-surface">Dr. Elena Rostova</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Lead Computational Chemist</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface px-space-xl py-space-xl"><div class="flex flex-col w-full gap-space-xl">
+<!-- Top Header & Breadcrumb Bar -->
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">Simulations</span>
+<span class="text-outline-variant font-mono-sm text-mono-sm">/</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">Setup</span>
+<span class="text-outline-variant font-mono-sm text-mono-sm">/</span>
+<span class="font-mono-sm text-mono-sm text-primary font-semibold">New Simulation</span>
+
+
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">New Molecular Dynamics Simulation</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Upload or fetch a structure to begin equilibrium and production parametrization.</p>
+</div>
+<!-- Cluster Stage Badge / Quick Stats -->
+<div class="flex items-center gap-space-md self-start md:self-auto">
+<div class="px-space-md py-space-xs rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Allocated GPU Node</span>
+
+</div>
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-colors flex items-center gap-1" id="config-presets-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+        Config Presets
+      </button>
+</div>
+</div>
+<!-- Main 2-Column Computational Workbench Canvas -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- LEFT COLUMN: 3D Structure Viewer & Stage (8 Cols ~65%) -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<!-- 3D Viewer Main Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden relative border border-surface-container"><div class="h-14 px-space-md flex items-center justify-between bg-surface-container-lowest border-b border-surface-container/50"><div class="flex items-center gap-space-md"><div class="relative inline-flex items-center"><select class="bg-surface-container-low text-on-surface font-body-sm text-body-sm pl-3 pr-8 py-1.5 rounded-lg focus:outline-none cursor-pointer appearance-none"><option selected="">Cartoon</option><option>Ball-and-stick</option><option>Sphere (VDW)</option><option>Wireframe</option></select><span class="material-symbols-outlined absolute right-2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span></div><div class="flex items-center gap-2"><span class="text-body-sm font-medium text-on-surface-variant">Surface</span><button class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-mono-sm cursor-pointer" type="button"><span class="w-3 h-3 rounded-full bg-surface-container-lowest shadow-xs"></span><span class="">OFF</span></button></div></div><div class="flex items-center gap-space-sm"><button class="text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors" type="button">Center</button><span class="text-outline-variant">•</span><button class="text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors" type="button">Reset</button></div></div><div class="w-full h-[540px] bg-surface-container-lowest flex flex-col items-center justify-center gap-space-sm p-space-xl"><div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center text-outline-variant"><span class="material-symbols-outlined text-[36px]">grain</span></div><p class="text-body-md text-on-surface-variant text-center font-normal">Load a structure to preview it here.</p></div></div>
+<!-- Secondary Biophysical Overview Card: Solvation Preview & Force Field Matrix -->
+</div>
+<!-- RIGHT COLUMN: Setup & Parameter Pipeline Cards (4 Cols ~35%, ~380px fixed-feel) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md w-full"><div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md border border-surface-container"><div class="flex flex-col gap-space-xxs"><div class="flex items-center justify-between"><span class="font-title-sm text-title-sm text-on-surface">Structure Input Mode</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Stage 1 of 3</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Select your input structure pipeline.</span></div><div class="p-1 rounded-xl bg-surface-container-low flex items-center gap-1"><button class="flex-1 py-1.5 px-2 rounded-lg bg-[#eff4ff] text-[#2f5aef] font-body-sm text-body-sm font-medium text-center transition-all" id="tab-prot-lig" type="button">Protein + Ligand</button><button class="flex-1 py-1.5 px-2 rounded-lg text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all text-center" id="tab-complex" type="button">Complex</button><button class="flex-1 py-1.5 px-2 rounded-lg text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all text-center" id="tab-rcsb" type="button">RCSB PDB</button></div></div><div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg border border-surface-container"><div class="flex flex-col"><span class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider mb-2">Protein</span><div class="w-full h-[130px] border-2 border-dashed border-outline-variant/60 hover:border-primary/50 bg-surface-container-low/50 hover:bg-surface-container-low rounded-2xl flex flex-col items-center justify-center p-4 text-center transition cursor-pointer group"><div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant group-hover:text-primary transition-colors shadow-xs"><span class="material-symbols-outlined text-[20px]">upload</span></div><span class="text-body-sm font-semibold text-on-surface mt-2">Upload Protein Structure</span><span class="text-[11px] text-on-surface-variant mt-0.5 font-mono-sm">PDB, mmCIF, PDBQT</span></div></div><div class="flex flex-col"><span class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider mb-2">Ligand</span><div class="w-full h-[130px] border-2 border-dashed border-outline-variant/60 hover:border-primary/50 bg-surface-container-low/50 hover:bg-surface-container-low rounded-2xl flex flex-col items-center justify-center p-4 text-center transition cursor-pointer group"><div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant group-hover:text-primary transition-colors shadow-xs"><span class="material-symbols-outlined text-[20px]">upload</span></div><span class="text-body-sm font-semibold text-on-surface mt-2">Upload Ligand Structure</span><span class="text-[11px] text-on-surface-variant mt-0.5 font-mono-sm">SDF, MOL2, PDBQT</span></div></div><div class="pt-space-xs flex flex-col gap-space-sm"><button class="w-full py-3.5 px-4 rounded-xl bg-primary-fixed-dim text-on-primary font-title-sm text-body-md cursor-not-allowed shadow-none flex items-center justify-center gap-2" disabled="" type="button"><span class="">Prepare Simulation</span><span class="material-symbols-outlined text-[18px]">arrow_forward</span></button><p class="text-[12px] text-on-surface-variant text-center">Upload both a protein and a ligand structure to continue.</p></div></div><div class="px-space-md py-space-xs rounded-lg bg-surface-container-low flex items-center justify-between text-on-surface-variant font-mono-sm text-[11px]"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">lock</span> Encrypted Enclave Compute</span><span class="">Awaiting Input</span></div></div>
+</div>
+</div>
+<script>
+  // Interactive micro-state toggle handling
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mode selector tab transitions
+    const tabs = ['tab-prot-lig', 'tab-complex', 'tab-rcsb'];
+    tabs.forEach(tabId => {
+      const el = document.getElementById(tabId);
+      if (!el) return;
+      el.addEventListener('click', () => {
+        tabs.forEach(id => {
+          const t = document.getElementById(id);
+          if (t) {
+            t.className = "flex-1 py-1.5 px-2 rounded-lg text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all text-center";
+          }
+        });
+        el.className = "flex-1 py-1.5 px-2 rounded-lg bg-surface-container-lowest text-primary font-body-sm text-body-sm font-semibold shadow-sm text-center transition-all";
+      });
+    });
+
+    // Solvation Box toggle handling
+    const boxToggleBtn = document.getElementById('box-toggle-btn');
+    let boxVisible = true;
+    if (boxToggleBtn) {
+      boxToggleBtn.addEventListener('click', () => {
+        boxVisible = !boxVisible;
+        if (typeof window.__toggleSolvationBox === 'function') {
+          window.__toggleSolvationBox(boxVisible);
+        }
+        const icon = boxToggleBtn.querySelector('.material-symbols-outlined');
+        const pulse = boxToggleBtn.querySelector('.animate-pulse, .bg-outline-variant');
+        if (boxVisible) {
+          boxToggleBtn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-body-sm text-body-sm font-semibold shadow-sm hover:bg-primary transition-all";
+          if (icon) icon.textContent = 'visibility';
+          if (pulse) {
+            pulse.className = "w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse";
+          }
+        } else {
+          boxToggleBtn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm hover:bg-surface-container transition-all";
+          if (icon) icon.textContent = 'visibility_off';
+          if (pulse) {
+            pulse.className = "w-2 h-2 rounded-full bg-outline-variant";
+          }
+        }
+      });
+    }
+
+    // Reset view camera rotation
+    const resetBtn = document.getElementById('reset-view-btn');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        if (typeof window.__molViewerReset === 'function') {
+          window.__molViewerReset();
+        }
+      });
+    }
+
+    // Center view
+    const centerBtn = document.getElementById('center-cam-btn');
+    if (centerBtn) {
+      centerBtn.addEventListener('click', () => {
+        if (typeof window.__molViewerReset === 'function') {
+          window.__molViewerReset();
+        }
+      });
+    }
+
+    // Surface pill toggle visual response
+    const surfaceBtn = document.getElementById('surface-toggle-btn');
+    if (surfaceBtn) {
+      surfaceBtn.addEventListener('click', () => {
+        const dot = surfaceBtn.querySelector('.rounded-full');
+        if (dot.classList.contains('bg-primary')) {
+          dot.classList.remove('bg-primary');
+          dot.classList.add('bg-outline');
+          surfaceBtn.classList.remove('text-primary');
+          surfaceBtn.classList.add('text-on-surface-variant');
+        } else {
+          dot.classList.add('bg-primary');
+          dot.classList.remove('bg-outline');
+          surfaceBtn.classList.add('text-primary');
+          surfaceBtn.classList.remove('text-on-surface-variant');
+        }
+      });
+    }
+
+    // Ligand radio selection styling
+    const radios = document.querySelectorAll('input[name="primary_ligand"]');
+    radios.forEach(radio => {
+      radio.addEventListener('change', (e) => {
+        document.querySelectorAll('#ligand-radio-group label').forEach(label => {
+          label.classList.remove('bg-[#eff4ff]', 'border', 'border-primary/20');
+          label.classList.add('bg-surface-container-low');
+        });
+        const activeLabel = e.target.closest('label');
+        if (activeLabel) {
+          activeLabel.classList.remove('bg-surface-container-low');
+          activeLabel.classList.add('bg-[#eff4ff]', 'border', 'border-primary/20');
+        }
+      });
+    });
+  });
+</script></main></div>
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 overflow-y-auto hidden" id="param-modal"><div class="bg-surface-container-lowest rounded-2xl shadow-xl max-w-2xl w-full border border-surface-container-high flex flex-col my-auto max-h-[90vh] overflow-hidden"><div class="px-space-xl py-space-lg border-b border-surface-container flex items-center justify-between bg-surface-container-low/50"><div class="flex flex-col gap-0.5"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[22px]">tune</span><h2 class="font-headline-lg text-title-sm font-bold text-on-surface tracking-tight">Simulation System Parameterization</h2></div><p class="font-body-sm text-body-sm text-on-surface-variant">Configure periodic boundary solvent box, ion neutralization, and molecular mechanics force field parameters.</p></div><button class="w-8 h-8 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors" id="close-modal-x" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="p-space-xl overflow-y-auto flex flex-col gap-space-lg"><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">science</span> 1. Force Field Engine &amp; Topology</label><div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm"><label class="p-space-md rounded-xl border-2 border-primary bg-[#eff4ff] cursor-pointer flex flex-col gap-1.5 transition-all shadow-xs relative"><div class="flex items-center justify-between"><span class="font-title-sm text-body-md font-bold text-on-surface">CHARMM36m</span><span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-mono-sm text-[10px] font-bold uppercase">Recommended</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">All-atom additive force field with modified CMAP potentials for folded and intrinsically disordered domains.</p><div class="flex flex-wrap items-center gap-1 font-mono-sm text-[11px] text-primary pt-1"><span class="px-1.5 py-0.5 rounded bg-surface-container-lowest shadow-xs">Water: TIP3P-CHARMM</span><span class="px-1.5 py-0.5 rounded bg-surface-container-lowest shadow-xs">Ligand: CGenFF 4.6</span></div><input checked="" class="hidden" name="force_field" type="radio" value="charmm36m"></label><label class="p-space-md rounded-xl border border-surface-container-high bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer flex flex-col gap-1.5 transition-all"><div class="flex items-center justify-between"><span class="font-title-sm text-body-md font-medium text-on-surface">AMBER ff14SB</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Classic</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Side-chain dihedral modifications with empirical fitting to solution NMR and crystallography metrics.</p><div class="flex flex-wrap items-center gap-1 font-mono-sm text-[11px] text-on-surface-variant pt-1"><span class="px-1.5 py-0.5 rounded bg-surface-container-low">Water: TIP3P / OPC</span><span class="px-1.5 py-0.5 rounded bg-surface-container-low">Ligand: GAFF2</span></div><input class="hidden" name="force_field" type="radio" value="amber14sb"></label></div></div><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">crop_free</span> 2. Solvation Box Geometry &amp; Buffer Clearance</label><div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-md"><div class="flex flex-col gap-1.5"><span class="font-body-sm text-body-sm font-medium text-on-surface">Periodic Boundary Shape</span><div class="grid grid-cols-3 gap-1 p-1 rounded-lg bg-surface-container-lowest"><button class="py-1 px-2 rounded-md bg-primary-container text-on-primary font-body-sm text-body-sm font-medium text-center shadow-xs" type="button">Triclinic (Min Vol)</button><button class="py-1 px-2 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm text-center" type="button">Cubic</button><button class="py-1 px-2 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm text-center" type="button">Dodecahedron</button></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md items-center"><div class="flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-body-sm text-body-sm text-on-surface">Solute-to-Wall Clearance:</span><span class="font-mono-data text-mono-data text-primary font-bold" id="buffer-val">10.0 Å</span></div><input class="w-full accent-primary cursor-pointer" id="buffer-slider" max="16" min="8" step="0.5" type="range" value="10"><span class="font-mono-sm text-[11px] text-on-surface-variant">Minimum 1.0 nm distance ensures no periodic solute interaction.</span></div><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-xs flex flex-col gap-0.5 border border-surface-container-high"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Estimated System Footprint</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">78.4 × 78.4 × 78.4 Å</span><span class="font-mono-sm text-[11px] text-tertiary">~14,280 TIP3P water molecules</span></div></div></div></div><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">grain</span> 3. Ion Neutralization &amp; Physiological Salt</label><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="p-space-md rounded-xl bg-surface-container-lowest border border-surface-container-high flex flex-col gap-space-xs"><label class="flex items-start gap-2 cursor-pointer"><input checked="" class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"><div class="flex flex-col"><span class="font-body-sm text-body-sm font-semibold text-on-surface">Auto-Neutralize Solute Net Charge</span><span class="font-mono-sm text-[11px] text-on-surface-variant">Current net charge: -4.0e → Add 4 Na⁺ counter-ions</span></div></label></div><div class="p-space-md rounded-xl bg-surface-container-lowest border border-surface-container-high flex items-center justify-between gap-space-sm"><div class="flex flex-col"><span class="font-body-sm text-body-sm font-semibold text-on-surface">Added Salt (NaCl)</span><span class="font-mono-sm text-[11px] text-on-surface-variant">Physiological target ionic strength</span></div><div class="flex items-center gap-1.5"><input class="w-20 px-2 py-1 rounded-lg bg-surface-container-low font-mono-data text-mono-data text-right font-bold text-on-surface focus:outline-none" max="1.0" min="0" step="0.01" type="number" value="0.15"><span class="font-mono-sm text-mono-sm text-on-surface-variant">M</span></div></div></div></div><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">offline_bolt</span> 4. Long-Range Electrostatics &amp; Integrator</label><div class="grid grid-cols-3 gap-space-sm"><div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-0.5"><span class="font-mono-sm text-mono-sm text-on-surface-variant">PME Real Cutoff</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">1.2 nm (12.0 Å)</span></div><div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-0.5"><span class="font-mono-sm text-mono-sm text-on-surface-variant">LINCS Constraint</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">All H-Bonds</span></div><div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-0.5"><span class="font-mono-sm text-mono-sm text-on-surface-variant">Integration Step</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">2.0 fs</span></div></div></div></div><div class="px-space-xl py-space-md border-t border-surface-container flex items-center justify-between bg-surface-container-low/50"><button class="text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm flex items-center gap-1 transition-colors" id="reset-params-btn" type="button"><span class="material-symbols-outlined text-[16px]">restart_alt</span> Reset Defaults</button><div class="flex items-center gap-space-sm"><button class="px-space-md py-2 rounded-lg bg-surface-container-lowest border border-surface-container-high hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-colors" id="cancel-param-btn" type="button">Cancel</button><button class="px-space-lg py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-body-sm text-body-sm font-semibold shadow-sm transition-all flex items-center gap-1.5" id="apply-param-btn" type="button"><span class="material-symbols-outlined text-[18px]">check</span> Apply &amp; Parametrize</button></div></div></div></div><script>document.addEventListener('DOMContentLoaded', () => { 
+  const modal = document.getElementById('param-modal'); 
+  const openBtn = document.getElementById('config-presets-btn'); 
+  const prepBtn = document.getElementById('start-prep-btn');
+  const closeX = document.getElementById('close-modal-x'); 
+  const cancelBtn = document.getElementById('cancel-param-btn'); 
+  const applyBtn = document.getElementById('apply-param-btn'); 
+  const slider = document.getElementById('buffer-slider'); 
+  const bufferVal = document.getElementById('buffer-val'); 
+  
+  const closeModal = () => { if (modal) modal.classList.add('hidden'); }; 
+  const openModal = () => { if (modal) modal.classList.remove('hidden'); }; 
+  
+  if (openBtn) openBtn.addEventListener('click', openModal); 
+  if (prepBtn) prepBtn.addEventListener('click', openModal);
+  if (closeX) closeX.addEventListener('click', closeModal); 
+  if (cancelBtn) cancelBtn.addEventListener('click', closeModal); 
+  if (applyBtn) applyBtn.addEventListener('click', closeModal); 
+  if (modal) { 
+    modal.addEventListener('click', (e) => { 
+      if (e.target === modal) closeModal(); 
+    }); 
+  } 
+  if (slider && bufferVal) { 
+    slider.addEventListener('input', (e) => { 
+      bufferVal.textContent = parseFloat(e.target.value).toFixed(1) + ' Å'; 
+    }); 
+  } 
+});</script>
+
+</body></html>
