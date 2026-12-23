@@ -1,384 +1,1041 @@
-<!DOCTYPE html><html lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
-    darkMode: "class",
-    theme: {
-      extend: {
-        "colors": {
-          "background": "#f8f9ff",
-          "on-primary": "#ffffff",
-          "outline": "#747687",
-          "on-secondary-fixed-variant": "#5a00c6",
-          "on-secondary-fixed": "#25005a",
-          "primary-fixed": "#dde1ff",
-          "on-error": "#ffffff",
-          "on-tertiary-container": "#8fffc9",
-          "primary-container": "#2f5aef",
-          "on-surface-variant": "#434655",
-          "secondary-container": "#8a4cfc",
-          "surface": "#f8f9ff",
-          "on-tertiary-fixed": "#002113",
-          "secondary": "#712ae2",
-          "on-surface": "#0b1c30",
-          "on-primary-container": "#e7e8ff",
-          "surface-container-high": "#dce9ff",
-          "tertiary": "#005d3e",
-          "on-primary-fixed-variant": "#0036bb",
-          "surface-bright": "#f8f9ff",
-          "surface-container-lowest": "#ffffff",
-          "tertiary-fixed": "#6ffbbe",
-          "on-error-container": "#93000a",
-          "inverse-on-surface": "#eaf1ff",
-          "error": "#ba1a1a",
-          "primary-fixed-dim": "#b8c4ff",
-          "on-tertiary-fixed-variant": "#005236",
-          "secondary-fixed": "#eaddff",
-          "error-container": "#ffdad6",
-          "on-background": "#0b1c30",
-          "tertiary-fixed-dim": "#4edea3",
-          "on-secondary-container": "#fffbff",
-          "on-primary-fixed": "#001454",
-          "primary": "#003fd3",
-          "on-secondary": "#ffffff",
-          "surface-container": "#e5eeff",
-          "surface-tint": "#1e4ee4",
-          "inverse-surface": "#213145",
-          "on-tertiary": "#ffffff",
-          "tertiary-container": "#007852",
-          "inverse-primary": "#b8c4ff",
-          "surface-container-highest": "#d3e4fe",
-          "secondary-fixed-dim": "#d2bbff",
-          "surface-dim": "#cbdbf5",
-          "surface-container-low": "#eff4ff",
-          "outline-variant": "#c4c5d8",
-          "surface-variant": "#d3e4fe"
-        },
-        "borderRadius": {
-          "DEFAULT": "0.25rem",
-          "lg": "0.5rem",
-          "xl": "0.75rem",
-          "full": "9999px"
-        },
-        "spacing": {
-          "margin": "1rem",
-          "gutter-desktop": "1.5rem",
-          "space-3xl": "3rem",
-          "space-sm": "0.5rem",
-          "space-xxs": "0.125rem",
-          "space-xs": "0.25rem",
-          "space-lg": "1rem",
-          "space-xl": "1.5rem",
-          "margin-desktop": "2rem",
-          "space-2xl": "2rem",
-          "gutter": "1rem",
-          "space-md": "0.75rem"
-        },
-        "fontFamily": {
-          "headline-lg": [
-            "Inter"
-          ],
-          "label-caps": [
-            "Inter"
-          ],
-          "mono-sm": [
-            "JetBrains Mono"
-          ],
-          "title-sm": [
-            "Inter"
-          ],
-          "headline-xl": [
-            "Inter"
-          ],
-          "body-lg": [
-            "Inter"
-          ],
-          "headline-xl-mobile": [
-            "Inter"
-          ],
-          "headline-md": [
-            "Inter"
-          ],
-          "display-lg": [
-            "Inter"
-          ],
-          "body-md": [
-            "Inter"
-          ],
-          "body-sm": [
-            "Inter"
-          ],
-          "mono-data": [
-            "JetBrains Mono"
-          ]
-        },
-        "fontSize": {
-          "headline-lg": [
-            "24px",
-            {
-              "lineHeight": "32px",
-              "letterSpacing": "-0.01em",
-              "fontWeight": "600"
-            }
-          ],
-          "label-caps": [
-            "11px",
-            {
-              "lineHeight": "16px",
-              "letterSpacing": "0.05em",
-              "fontWeight": "600"
-            }
-          ],
-          "mono-sm": [
-            "11px",
-            {
-              "lineHeight": "14px",
-              "letterSpacing": "0.03em",
-              "fontWeight": "500"
-            }
-          ],
-          "title-sm": [
-            "16px",
-            {
-              "lineHeight": "24px",
-              "fontWeight": "600"
-            }
-          ],
-          "headline-xl": [
-            "32px",
-            {
-              "lineHeight": "40px",
-              "letterSpacing": "-0.015em",
-              "fontWeight": "600"
-            }
-          ],
-          "body-lg": [
-            "15px",
-            {
-              "lineHeight": "22px",
-              "fontWeight": "400"
-            }
-          ],
-          "headline-xl-mobile": [
-            "26px",
-            {
-              "lineHeight": "34px",
-              "letterSpacing": "-0.01em",
-              "fontWeight": "600"
-            }
-          ],
-          "headline-md": [
-            "20px",
-            {
-              "lineHeight": "28px",
-              "letterSpacing": "-0.005em",
-              "fontWeight": "600"
-            }
-          ],
-          "display-lg": [
-            "40px",
-            {
-              "lineHeight": "48px",
-              "letterSpacing": "-0.02em",
-              "fontWeight": "700"
-            }
-          ],
-          "body-md": [
-            "13px",
-            {
-              "lineHeight": "20px",
-              "fontWeight": "400"
-            }
-          ],
-          "body-sm": [
-            "12px",
-            {
-              "lineHeight": "18px",
-              "fontWeight": "400"
-            }
-          ],
-          "mono-data": [
-            "12px",
-            {
-              "lineHeight": "16px",
-              "letterSpacing": "0.02em",
-              "fontWeight": "500"
-            }
-          ]
-        }
+<!DOCTYPE html><html class="light" id="theme-root" lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><title>Pavan Reddy — AI/ML Engineer</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" class=""><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet" class=""><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "canvas-base": "var(--bg-canvas)",
+        "surface": "var(--bg-surface)",
+        "surface-subtle": "var(--bg-surface-subtle)",
+        "surface-elevated": "var(--bg-surface-elevated)",
+        "surface-container": "var(--bg-surface-container)",
+        "border-subtle": "var(--border-subtle)",
+        "border-active": "var(--border-active)",
+        "text-primary": "var(--text-primary)",
+        "text-muted": "var(--text-muted)",
+        "text-dim": "var(--text-dim)",
+        "primary": "#ce2818",
+        "primary-container": "#ce2818",
+        "badge-crimson-bg": "var(--badge-crimson-bg)",
+        "badge-crimson-border": "var(--badge-crimson-border)",
+        "badge-crimson-text": "var(--badge-crimson-text)",
+        "secondary-fixed-dim": "#0284c7",
+        "secondary-badge-bg": "var(--secondary-badge-bg)",
+        "secondary-badge-border": "var(--secondary-badge-border)",
+        "on-surface": "var(--text-primary)",
+        "on-surface-variant": "var(--text-muted)"
       },
-    },
-  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col shadow-[0_1px_8px_rgba(15,23,42,0.04)]"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Molecular Logo Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WNlMEEhJIVMNuW6aNGguHVXXj8D6JBWU89pyP8TvDAWmb1CQF4QalYys4z_ykO-cb6x_kdFIMMs7-WL6utOTSWegxEKnjFUroe1xko9FdIANJYyzKkmpjCOCK-OIbK-kVjNyfVgQFrsiJtmUYNP9jHUFsSKySgzCOrup3ecxv8Mc0RnQ8XS6lOkh9tr9MoVCEQwa_uG9UGV2eLd_ziG0Byp4NJ8tah6thW7NtCSS5wtKaEP4ElHanZAYHF"><div class="flex flex-col min-w-0"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">Molecular</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">by Centella</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs font-mono-sm text-mono-sm text-on-surface-variant uppercase tracking-wider">Platform</div></div><nav class="flex-1 px-space-sm flex flex-col gap-space-xxs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="projects" href="#"><span class="material-symbols-outlined text-[20px]">folder_open</span><span class="font-body-md text-body-md">Projects</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="simulations" href="#"><span class="material-symbols-outlined text-[20px]">biotech</span><span class="font-body-md text-body-md">Simulations</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="trajectory-analysis" href="#"><span class="material-symbols-outlined text-[20px]">hub</span><span class="font-body-md text-body-md">Trajectories</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="binding-affinity" href="#"><span class="material-symbols-outlined text-[20px]">scatter_plot</span><span class="font-body-md text-body-md">Binding Affinity</span></a></nav><div class="p-space-md bg-surface-container-lowest"><div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span><span class="font-label-caps text-label-caps text-on-surface uppercase">H100 Grid</span></div><div class="font-mono-sm text-mono-sm text-on-surface-variant">48 / 64 Nodes Active</div><div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden mt-space-xxs"><div class="bg-primary-container h-full w-3/4 rounded-full"></div></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><img alt="Molecular Logo Mark" class="h-8 w-auto object-contain hidden" src="https://lh3.googleusercontent.com/aida/AEtjO1WNlMEEhJIVMNuW6aNGguHVXXj8D6JBWU89pyP8TvDAWmb1CQF4QalYys4z_ykO-cb6x_kdFIMMs7-WL6utOTSWegxEKnjFUroe1xko9FdIANJYyzKkmpjCOCK-OIbK-kVjNyfVgQFrsiJtmUYNP9jHUFsSKySgzCOrup3ecxv8Mc0RnQ8XS6lOkh9tr9MoVCEQwa_uG9UGV2eLd_ziG0Byp4NJ8tah6thW7NtCSS5wtKaEP4ElHanZAYHF"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span><input class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm pl-9 pr-space-md py-space-sm rounded-lg focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="Search PDB code, simulation run, trajectory ID (e.g. 7KRR, sim_402)..." type="text"></div><div class="hidden xl:flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface"><span class="w-2 h-2 rounded-full bg-tertiary"></span></div></div><div class="flex items-center gap-space-lg"><nav class="flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="documentation" href="#">Documentation</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="compute-cluster" href="#">Infrastructure</a></nav><div class="h-5 w-px bg-surface-container-highest"></div><button aria-label="Notifications" class="relative p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-0.5 right-0.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-space-md pl-space-xs"><div class="flex flex-col text-right hidden lg:flex"><span class="font-body-md text-body-md font-semibold text-on-surface">Dr. Elena Rostova</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Lead Computational Chemist</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface px-space-xl py-space-xl"><div class="flex flex-col w-full gap-space-xl">
-<!-- Top Header & Breadcrumb Bar -->
-<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-space-md">
-<div class="flex flex-col gap-space-xs">
-<div class="flex items-center gap-space-xs flex-wrap">
-<span class="font-mono-sm text-mono-sm text-on-surface-variant">Simulations</span>
-<span class="text-outline-variant font-mono-sm text-mono-sm">/</span>
-<span class="font-mono-sm text-mono-sm text-on-surface-variant">Setup</span>
-<span class="text-outline-variant font-mono-sm text-mono-sm">/</span>
-<span class="font-mono-sm text-mono-sm text-primary font-semibold">New Simulation</span>
-
-
-</div>
-<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">New Molecular Dynamics Simulation</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant">Upload or fetch a structure to begin equilibrium and production parametrization.</p>
-</div>
-<!-- Cluster Stage Badge / Quick Stats -->
-<div class="flex items-center gap-space-md self-start md:self-auto">
-<div class="px-space-md py-space-xs rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
-<div class="flex flex-col">
-<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Allocated GPU Node</span>
-
-</div>
-<div class="w-2 h-2 rounded-full bg-tertiary"></div>
-</div>
-<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-colors flex items-center gap-1" id="config-presets-btn" type="button">
-<span class="material-symbols-outlined text-[16px]">tune</span>
-        Config Presets
+      borderRadius: {
+        DEFAULT: "0.125rem",
+        lg: "0.25rem",
+        xl: "0.5rem",
+        full: "0.75rem"
+      },
+      spacing: {
+        "space-xs": "0.25rem",
+        "space-sm": "0.5rem",
+        "space-md": "1rem",
+        "space-lg": "1.5rem",
+        "space-xl": "2.5rem",
+        "space-2xl": "4rem",
+        "space-3xl": "6rem",
+        "gutter": "1.5rem",
+        "margin": "2rem",
+        "margin-mobile": "1.25rem"
+      },
+      fontFamily: {
+        "headline-xl": ["Geist", "sans-serif"],
+        "headline-lg": ["Geist", "sans-serif"],
+        "headline-md": ["Geist", "sans-serif"],
+        "headline-sm": ["Geist", "sans-serif"],
+        "body-lg": ["Inter", "sans-serif"],
+        "body-md": ["Inter", "sans-serif"],
+        "body-sm": ["Inter", "sans-serif"],
+        "label-caps": ["JetBrains Mono", "monospace"],
+        "label-code": ["JetBrains Mono", "monospace"]
+      },
+      fontSize: {
+        "headline-xl": ["56px", { lineHeight: "64px", letterSpacing: "-0.035em", fontWeight: "600" }],
+        "headline-lg": ["38px", { lineHeight: "46px", letterSpacing: "-0.03em", fontWeight: "600" }],
+        "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "500" }],
+        "headline-sm": ["18px", { lineHeight: "26px", letterSpacing: "-0.015em", fontWeight: "600" }],
+        "body-lg": ["17px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "400" }],
+        "body-md": ["14px", { lineHeight: "22px", letterSpacing: "-0.005em", fontWeight: "400" }],
+        "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0em", fontWeight: "400" }],
+        "label-caps": ["11px", { lineHeight: "14px", letterSpacing: "0.08em", fontWeight: "600" }],
+        "label-code": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "400" }]
+      }
+    }
+  }
+};</script><style>
+  :root, html.light {
+    --bg-canvas: #fafafa;
+    --bg-surface: #ffffff;
+    --bg-surface-subtle: #f4f4f6;
+    --bg-surface-elevated: #ffffff;
+    --bg-surface-container: #f1f1f4;
+    --border-subtle: #e4e4e7;
+    --border-active: #d4d4d8;
+    --text-primary: #09090b;
+    --text-muted: #52525b;
+    --text-dim: #71717a;
+    --badge-crimson-bg: #fef2f2;
+    --badge-crimson-border: #fecaca;
+    --badge-crimson-text: #991b1b;
+    --secondary-badge-bg: #f0f9ff;
+    --secondary-badge-border: #bae6fd;
+    --terminal-bg: #f8f9fa;
+    --terminal-box: #fafafa;
+    --terminal-card: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.88);
+  }
+  html.dark {
+    --bg-canvas: #111112;
+    --bg-surface: #18181b;
+    --bg-surface-subtle: #202024;
+    --bg-surface-elevated: #1f1f23;
+    --bg-surface-container: #27272a;
+    --border-subtle: #27272a;
+    --border-active: #3f3f46;
+    --text-primary: #f4f4f5;
+    --text-muted: #a1a1aa;
+    --text-dim: #71717a;
+    --badge-crimson-bg: rgba(206, 40, 24, 0.15);
+    --badge-crimson-border: rgba(206, 40, 24, 0.35);
+    --badge-crimson-text: #ffb4a8;
+    --secondary-badge-bg: rgba(2, 132, 199, 0.15);
+    --secondary-badge-border: rgba(2, 132, 199, 0.35);
+    --terminal-bg: #131316;
+    --terminal-box: #0d0d10;
+    --terminal-card: #18181c;
+    --header-bg: rgba(17, 17, 18, 0.88);
+  }
+  .logo-theme {
+    transition: filter 0.2s ease;
+  }
+  html.dark .logo-theme {
+    filter: invert(0.95) hue-rotate(180deg);
+  }
+</style></head><body class="bg-canvas-base font-body-md text-on-surface antialiased selection:bg-primary selection:text-white transition-colors duration-200"><style id="inter-typography-override" class="">:root, body, h1, h2, h3, h4, h5, h6, p, span:not(.font-mono):not(.font-label-code):not(.font-label-caps):not(.material-symbols-outlined), a, button, input, select, textarea, .font-headline-xl, .font-headline-lg, .font-headline-md, .font-headline-sm, .font-body-lg, .font-body-md, .font-body-sm { font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif !important; } code, pre, .font-mono, .font-label-code, .font-label-caps { font-family: 'JetBrains Mono', monospace !important; }</style><style class="">@keyframes wave { 0% { transform: rotate(0deg); } 15% { transform: rotate(14deg); } 30% { transform: rotate(-12deg); } 45% { transform: rotate(14deg); } 60% { transform: rotate(-4deg); } 75% { transform: rotate(10deg); } 100% { transform: rotate(0deg); } } .animate-wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.2s infinite ease-in-out; }</style><header class="fixed top-0 w-full z-50 bg-[var(--header-bg)] backdrop-blur-xl border-b border-border-subtle shadow-[0_1px_4px_rgba(0,0,0,0.03)]"><div class="h-16 max-w-7xl mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group text-decoration-none" data-path="work" href="#"><img alt="Pavan Reddy Logo" class="logo-theme w-7 h-7 rounded-DEFAULT object-contain border border-border-active group-hover:border-primary transition-colors shadow-sm bg-white p-0.5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuogITdp-Ssr9oJl5Ha5vO4N1riEm8fqX6C1GdLh_FL8sFiP5TwVAhUuYN9C8LK06nIBopy5VIjd7PBXrxyf9DmXMZv1XXwWWy_ZJdMozCnk75670ZO9JAZbcNhx57VRZwEZXLrXidWPQlvLKo32MbnuYkzViT47rWZJZaZAd15VcZB3L6X9QkImr-kOgHgmlgdonBwRZcgEz9uCm9PS0CO1Uez1yXN9vm1Cn8w_Ber5upbD4LyD0JFreMosvWOkv3K8U"><span class="font-headline-sm text-headline-sm text-text-primary tracking-tight">Pavan Reddy</span></a></div><nav class="hidden md:flex items-center gap-1" data-active-classes="bg-surface-subtle text-text-primary font-medium rounded-lg"><a class="px-3 py-1.5 font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="work" href="#">Work</a><a class="px-3 py-1.5 font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="resume" href="#resume">Resume</a><a class="px-3 py-1.5 font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="cover-letter" href="#cover-letter">Cover Letter</a><a class="px-3 py-1.5 font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="experience" href="#experience">Experience</a><a class="px-3 py-1.5 font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="stack-and-skills" href="#stack-and-skills">Stack &amp; Skills</a><a class="px-3 py-1.5 font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="contact" href="#contact">Contact</a></nav><div class="flex items-center gap-space-md"><button aria-label="Toggle dark and light mode" class="relative flex items-center gap-1.5 px-2 py-1 bg-surface-subtle border border-border-subtle hover:border-border-active rounded-full transition-all duration-150 cursor-pointer shadow-xs group" id="theme-toggle-btn" type="button"><span class="material-symbols-outlined text-[16px] text-primary transition-colors duration-150 font-semibold" id="sun-icon">light_mode</span><span class="w-px h-3 bg-border-active"></span><span class="material-symbols-outlined text-[16px] text-text-dim transition-colors duration-150" id="moon-icon">dark_mode</span></button><a class="inline-flex items-center justify-center px-4 py-1.5 bg-text-primary text-surface font-body-sm text-body-sm font-medium rounded-DEFAULT hover:bg-primary transition-colors duration-150 shadow-sm" data-path="contact" href="#contact">Get in touch</a><div class="w-8 h-8 rounded-full bg-surface-subtle border border-border-subtle flex items-center justify-center text-text-primary font-semibold"><span class="material-symbols-outlined text-text-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-canvas-base"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Field -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-gradient-to-b from-primary/10 via-primary/0 to-transparent blur-[120px] pointer-events-none -z-10"></div>
+<div class="absolute top-96 right-[-80px] w-96 h-96 bg-blue-500/10 blur-[140px] pointer-events-none -z-10"></div>
+<!-- 1. Hero Section -->
+<section class="max-w-7xl mx-auto px-margin-mobile lg:px-margin pt-space-xl pb-space-3xl">
+<div class="flex flex-col items-start gap-space-lg"><!-- 2-Column Hero Layout on Desktop: Content Left, 3D Neural Network Right -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-center w-full">
+  <div class="lg:col-span-7 flex flex-col items-start gap-space-lg">
+    <!-- Hero Headline & Core Identity -->
+    <div class="flex flex-col gap-space-xs mt-space-sm max-w-5xl">
+      <div class="flex flex-wrap items-baseline gap-x-4"><h1 class="font-headline-xl text-headline-xl text-text-primary tracking-tight flex items-center gap-2"><span class="">Hey, I'm Pavan Reddy</span> <span class="animate-wave">👋</span></h1></div>
+      <p class="font-headline-md text-headline-md text-text-muted mt-2 font-normal">AI/ML Engineer building intelligent, production-oriented systems across machine learning, generative AI, and scientific computing.</p>
+    </div>
+    <!-- Narrative Statement -->
+    <div class="pt-space-sm max-w-5xl">
+      <p class="font-body-lg text-body-lg text-on-surface-variant font-normal leading-relaxed">
+        Architecting &amp; deploying production AI systems that accelerate therapeutic discovery. Bridging geometric deep learning, frontier LLM orchestration, and high-throughput molecular simulation across massive GPU clusters.
+      </p>
+    </div>
+    <!-- Primary Actions & CTAs -->
+    <div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+      <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-text-primary text-surface font-body-md text-body-md font-medium rounded-DEFAULT hover:bg-primary transition-all duration-150 group shadow-sm" href="#selected-systems">
+        <span class="">Explore Research &amp; Systems</span>
+        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+      </a>
+      <a class="inline-flex items-center gap-2 px-5 py-2.5 bg-surface text-text-primary border border-border-active rounded-DEFAULT hover:bg-surface-subtle hover:border-text-muted transition-all duration-150 shadow-sm" href="#experience">
+        <span class="material-symbols-outlined text-[18px] text-text-muted">description</span>
+        <span class="">Read Technical Bio</span>
+      </a>
+      <button class="inline-flex items-center gap-1.5 px-3 py-2.5 font-label-code text-label-code text-text-muted hover:text-text-primary transition-colors cursor-pointer" onclick="navigator.clipboard.writeText('pavan.reddy@example.com'); const el = document.getElementById('hero-copy-hint'); el.innerText = 'Copied!'; setTimeout(() =&gt; el.innerText = 'Copy Email', 2000);">
+        <span class="material-symbols-outlined text-[16px]">content_copy</span>
+        <span class="" id="hero-copy-hint">Copy Email</span>
       </button>
+    </div>
+  </div>
+
+  <!-- Right Column: Interactive 3D Neural Network Visualization -->
+  <div class="lg:col-span-5 flex items-center justify-center relative w-full"><div class="relative flex items-center justify-center w-full max-w-lg mx-auto"><div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-blue-500/10 rounded-full blur-2xl transform scale-90 pointer-events-none -z-10"></div><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC38r5m25oSkcSdFcJR42sY6foirBj4ZWkSJ6sjBm0hbxw665FJ-aiztV1lB9EtTgwQerKNel4Jrrror6S4YgTDHVxdOHNarloVstAJXguxb4Jco5bwlpd3-fjm1k9NaAzgr7Cuku3RL6iCtp2j9Z_yRBKDGMuEvFu6Iw9jsqQCAX7tCKVjQd933i8-2DTsBEZbxkIxnY5PPHmTcK846L8TPrezso9bf-Rima9UmqH7zPcA9ula8SYfW_27KoOo_wPuVnPnJ5mVBuP0PtE" alt="Organic layered topographic contours" class="w-full max-w-[420px] lg:max-w-[480px] object-contain transition-transform duration-300 hover:scale-105 select-none"></div></div>
+</div>
+
+<!-- Hairline Telemetry Grid / Stat Tickers -->
+<div class="w-full mt-space-xl pt-space-lg border-t border-border-subtle grid grid-cols-2 md:grid-cols-4 gap-space-md">
+  <div class="flex flex-col p-4 bg-surface border border-border-subtle rounded-DEFAULT shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+    <span class="font-headline-md text-headline-md text-text-primary font-semibold tracking-tight">4x</span>
+    <span class="font-label-caps text-label-caps text-text-muted uppercase tracking-wider mt-1">Faster Screening Time</span>
+    <span class="font-label-code text-[10px] text-primary mt-2 font-mono font-medium">Parallelized CUDA batching</span>
+  </div>
+  <div class="flex flex-col p-4 bg-surface border border-border-subtle rounded-DEFAULT shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+    <span class="font-headline-md text-headline-md text-text-primary font-semibold tracking-tight">99.9%</span>
+    <span class="font-label-caps text-label-caps text-text-muted uppercase tracking-wider mt-1">Pipeline Uptime</span>
+    <span class="font-label-code text-[10px] text-primary mt-2 font-mono font-medium">Triton + Kubernetes SLA</span>
+  </div>
+  <div class="flex flex-col p-4 bg-surface border border-border-subtle rounded-DEFAULT shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+    <span class="font-headline-md text-headline-md text-text-primary font-semibold tracking-tight">120M+</span>
+    <span class="font-label-caps text-label-caps text-text-muted uppercase tracking-wider mt-1">Molecules Screened</span>
+    <span class="font-label-code text-[10px] text-primary mt-2 font-mono font-medium">Combinatorial virtual sets</span>
+  </div>
+  <div class="flex flex-col p-4 bg-surface border border-border-subtle rounded-DEFAULT shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+    <span class="font-headline-md text-headline-md text-text-primary font-semibold tracking-tight">3</span>
+    <span class="font-label-caps text-label-caps text-text-muted uppercase tracking-wider mt-1">Published Architectures</span>
+    <span class="font-label-code text-[10px] text-primary mt-2 font-mono font-medium">NeurIPS • ICML Workshops</span>
+  </div>
+</div>
+
+<div class="w-full mt-space-xl pt-8 pb-8 border-t border-b border-border-subtle overflow-hidden relative bg-surface-subtle/40">
+  <style>@keyframes marqueeLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } } @keyframes marqueeRight { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } } .scroll-left-row { display: flex; width: max-content; animation: marqueeLeft 38s linear infinite; } .scroll-right-row { display: flex; width: max-content; animation: marqueeRight 38s linear infinite; } .scroll-left-row:hover, .scroll-right-row:hover { animation-play-state: paused; }</style>
+  <div class="flex items-center justify-between gap-3 mb-5 px-margin-mobile lg:px-0 max-w-7xl mx-auto">
+    <div class="flex items-center gap-2">
+      <span class="relative flex h-2 w-2">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+      </span>
+      <span class="font-label-caps text-[11px] text-text-muted uppercase tracking-widest font-mono font-medium">PRODUCTION INFRASTRUCTURE &amp; CORE TOOLING STACK</span>
+    </div>
+    <span class="font-label-code text-[11px] text-text-dim font-mono hidden sm:inline-flex items-center gap-1.5">
+      <span class="material-symbols-outlined text-[13px]">pause_circle</span>PAUSE ON HOVER
+    </span>
+  </div>
+  <div class="relative w-full overflow-hidden flex flex-col gap-4">
+    <div class="pointer-events-none absolute inset-y-0 left-0 w-24 md:w-44 bg-gradient-to-r from-canvas-base via-canvas-base/80 to-transparent z-10"></div>
+    <div class="pointer-events-none absolute inset-y-0 right-0 w-24 md:w-44 bg-gradient-to-l from-canvas-base via-canvas-base/80 to-transparent z-10"></div>
+    <div class="scroll-left-row flex items-center gap-4 py-1">
+      <div class="flex items-center gap-4 shrink-0">
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#387EB8" d="M11.9 1.5c-5.5 0-5.2 2.4-5.2 2.4l.03 2.5h5.3v.8H4.6S1.5 7 1.5 12.3s2.7 5.1 2.7 5.1h1.6v-2.3s-.1-2.7 2.7-2.7h4.6s2.6.1 2.6-2.5V4.1s.4-2.6-3.8-2.6zm-2.9 1.6c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z"></path><path fill="#FFE052" d="M12.1 22.5c5.5 0 5.2-2.4 5.2-2.4l-.03-2.5h-5.3v-.8h7.4s3.1.2 3.1-5.1-2.7-5.1-2.7-5.1h-1.6v2.3s.1 2.7-2.7 2.7H10.9s-2.6-.1-2.6 2.5v5.8s-.4 2.6 3.8 2.6zm2.9-1.6c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"></path></svg><span class="font-medium text-[14px] text-text-primary">Python</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#EE4C2C" d="M12.6 2.1l-.8.8 3.5 3.5.8-.8-3.5-3.5zm3.9 4.1a6.6 6.6 0 00-9 9l-1.3 1.3a8.5 8.5 0 0111.6-11.6l-1.3 1.3zm.7 3.3l-1.3 1.3a3.8 3.8 0 01-5.2 5.2l-1.3 1.3a5.6 5.6 0 007.8-7.8z"></path></svg><span class="font-medium text-[14px] text-text-primary">PyTorch</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><circle cx="7.5" cy="12" r="5.5" fill="#F89939"></circle><circle cx="16.5" cy="12" r="5.5" fill="#3499CD"></circle></svg><span class="font-medium text-[14px] text-text-primary">scikit-learn</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><rect x="4" y="4" width="4" height="16" rx="1" fill="#150458"></rect><rect x="10" y="8" width="4" height="12" rx="1" fill="#E70488"></rect><rect x="16" y="4" width="4" height="8" rx="1" fill="#FFD43B"></rect></svg><span class="font-medium text-[14px] text-text-primary">Pandas</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#4DABCF" d="M4 6.5v11l7.5 4.5V11L4 6.5zm8.5 15.5l7.5-4.5v-11L12.5 11v11zM19.5 5.5L12 1 4.5 5.5 12 10l7.5-4.5z"></path></svg><span class="font-medium text-[14px] text-text-primary">NumPy</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#11557C" d="M2 19h20V5H2v14zm2-2V7h3.5v10H4zm5.5 0V9h3.5v8h-3.5zm5.5 0v-5h3.5v5H15zm5.5 0v-2H19v2h1.5z"></path></svg><span class="font-medium text-[14px] text-text-primary">Matplotlib</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#059669"></circle><path fill="#ffffff" d="M13 3.5L6.5 13H12l-1 7.5L17.5 11H12l1-7.5z"></path></svg><span class="font-medium text-[14px] text-text-primary">FastAPI</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#E92063" d="M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2zm4 4v10h2.5v-3.5h2a3.25 3.25 0 000-6.5H9zm2.5 2.2h2a1.05 1.05 0 010 2.1h-2V9.2z"></path></svg><span class="font-medium text-[14px] text-text-primary">Pydantic</span></div>
+      </div>
+      <div class="flex items-center gap-4 shrink-0" aria-hidden="true">
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#387EB8" d="M11.9 1.5c-5.5 0-5.2 2.4-5.2 2.4l.03 2.5h5.3v.8H4.6S1.5 7 1.5 12.3s2.7 5.1 2.7 5.1h1.6v-2.3s-.1-2.7 2.7-2.7h4.6s2.6.1 2.6-2.5V4.1s.4-2.6-3.8-2.6zm-2.9 1.6c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z"></path><path fill="#FFE052" d="M12.1 22.5c5.5 0 5.2-2.4 5.2-2.4l-.03-2.5h-5.3v-.8h7.4s3.1.2 3.1-5.1-2.7-5.1-2.7-5.1h-1.6v2.3s.1 2.7-2.7 2.7H10.9s-2.6-.1-2.6 2.5v5.8s-.4 2.6 3.8 2.6zm2.9-1.6c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"></path></svg><span class="font-medium text-[14px] text-text-primary">Python</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#EE4C2C" d="M12.6 2.1l-.8.8 3.5 3.5.8-.8-3.5-3.5zm3.9 4.1a6.6 6.6 0 00-9 9l-1.3 1.3a8.5 8.5 0 0111.6-11.6l-1.3 1.3zm.7 3.3l-1.3 1.3a3.8 3.8 0 01-5.2 5.2l-1.3 1.3a5.6 5.6 0 007.8-7.8z"></path></svg><span class="font-medium text-[14px] text-text-primary">PyTorch</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><circle cx="7.5" cy="12" r="5.5" fill="#F89939"></circle><circle cx="16.5" cy="12" r="5.5" fill="#3499CD"></circle></svg><span class="font-medium text-[14px] text-text-primary">scikit-learn</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><rect x="4" y="4" width="4" height="16" rx="1" fill="#150458"></rect><rect x="10" y="8" width="4" height="12" rx="1" fill="#E70488"></rect><rect x="16" y="4" width="4" height="8" rx="1" fill="#FFD43B"></rect></svg><span class="font-medium text-[14px] text-text-primary">Pandas</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#4DABCF" d="M4 6.5v11l7.5 4.5V11L4 6.5zm8.5 15.5l7.5-4.5v-11L12.5 11v11zM19.5 5.5L12 1 4.5 5.5 12 10l7.5-4.5z"></path></svg><span class="font-medium text-[14px] text-text-primary">NumPy</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#11557C" d="M2 19h20V5H2v14zm2-2V7h3.5v10H4zm5.5 0V9h3.5v8h-3.5zm5.5 0v-5h3.5v5H15zm5.5 0v-2H19v2h1.5z"></path></svg><span class="font-medium text-[14px] text-text-primary">Matplotlib</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#059669"></circle><path fill="#ffffff" d="M13 3.5L6.5 13H12l-1 7.5L17.5 11H12l1-7.5z"></path></svg><span class="font-medium text-[14px] text-text-primary">FastAPI</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#E92063" d="M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2zm4 4v10h2.5v-3.5h2a3.25 3.25 0 000-6.5H9zm2.5 2.2h2a1.05 1.05 0 010 2.1h-2V9.2z"></path></svg><span class="font-medium text-[14px] text-text-primary">Pydantic</span></div>
+      </div>
+    </div>
+    <div class="scroll-right-row flex items-center gap-4 py-1">
+      <div class="flex items-center gap-4 shrink-0">
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#336791" d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm1 3.5c1.8 0 3.2 1.4 3.2 3.2 0 1-.5 1.9-1.2 2.5 1.9.8 3.2 2.6 3.2 4.8 0 2.9-2.3 5.2-5.2 5.2s-5.2-2.3-5.2-5.2c0-2.2 1.3-4 3.2-4.8-.7-.6-1.2-1.5-1.2-2.5 0-1.8 1.4-3.2 3.2-3.2z"></path></svg><span class="font-medium text-[14px] text-text-primary">PostgreSQL</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#2496ED" d="M13 8.5h2.5V11H13V8.5zm-3.5 0H12V11H9.5V8.5zm-3.5 0H8V11H6V8.5zm7 3.5h2.5v2.5H13V12zm-3.5 0H12v2.5H9.5V12zm-3.5 0H8v2.5H6V12zM2.5 14.5c.5 4 4 6.5 9.5 6.5 7.5 0 10-5.5 10-9 0-.5 0-.8-.1-1.2-.7.4-1.6.6-2.6.6-2.5 0-4-1.5-4.8-3.1h-8v6.7h-4z"></path></svg><span class="font-medium text-[14px] text-text-primary">Docker</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#4285F4" d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"></path></svg><span class="font-medium text-[14px] text-text-primary">Google Cloud Platform</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#F05032" d="M21.7 10.6L13.4 2.3a1.9 1.9 0 00-2.7 0L8.4 4.6l3.4 3.4a2.2 2.2 0 012.8 2.8l3.3 3.3a2.2 2.2 0 11-1.3 1.3l-3.1-3.1v4.8a2.2 2.2 0 11-1.8 0V12a2.2 2.2 0 01-1.2-2.9L7.1 5.8 2.3 10.6a1.9 1.9 0 000 2.7l8.3 8.3c.7.7 2 .7 2.7 0l8.4-8.3a1.9 1.9 0 000-2.7z"></path></svg><span class="font-medium text-[14px] text-text-primary">Git</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0 fill-current text-text-primary" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg><span class="font-medium text-[14px] text-text-primary">GitHub</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#FC6D26" d="M22.65 14.39L20.6 8.08a.9.9 0 00-1.7 0L17.2 13.5H6.8L5.1 8.08a.9.9 0 00-1.7 0L1.35 14.39a1.5 1.5 0 00.54 1.67L12 23.3l10.11-7.24a1.5 1.5 0 00.54-1.67z"></path></svg><span class="font-medium text-[14px] text-text-primary">GitLab</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#FCC624" d="M12 2a4.5 4.5 0 00-4.5 4.5c0 2.2 1.5 4 3.5 4.4V14H8a4 4 0 00-4 4v4h16v-4a4 4 0 00-4-4h-3v-3.1c2-.4 3.5-2.2 3.5-4.4A4.5 4.5 0 0012 2z"></path><circle cx="10.5" cy="6" r=".8" fill="#000"></circle><circle cx="13.5" cy="6" r=".8" fill="#000"></circle><ellipse cx="12" cy="7.5" rx="1" ry=".5" fill="#F37021"></ellipse></svg><span class="font-medium text-[14px] text-text-primary">Linux</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#0A9EDC" d="M3 5h8v8H3V5z"></path><path fill="#FF6B6B" d="M13 5h8v8h-8V5z"></path><path fill="#00D26A" d="M3 15h8v4H3v-4z"></path><path fill="#FCC624" d="M13 15h8v4h-8v-4z"></path></svg><span class="font-medium text-[14px] text-text-primary">Pytest</span></div>
+      </div>
+      <div class="flex items-center gap-4 shrink-0" aria-hidden="true">
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#336791" d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm1 3.5c1.8 0 3.2 1.4 3.2 3.2 0 1-.5 1.9-1.2 2.5 1.9.8 3.2 2.6 3.2 4.8 0 2.9-2.3 5.2-5.2 5.2s-5.2-2.3-5.2-5.2c0-2.2 1.3-4 3.2-4.8-.7-.6-1.2-1.5-1.2-2.5 0-1.8 1.4-3.2 3.2-3.2z"></path></svg><span class="font-medium text-[14px] text-text-primary">PostgreSQL</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#2496ED" d="M13 8.5h2.5V11H13V8.5zm-3.5 0H12V11H9.5V8.5zm-3.5 0H8V11H6V8.5zm7 3.5h2.5v2.5H13V12zm-3.5 0H12v2.5H9.5V12zm-3.5 0H8v2.5H6V12zM2.5 14.5c.5 4 4 6.5 9.5 6.5 7.5 0 10-5.5 10-9 0-.5 0-.8-.1-1.2-.7.4-1.6.6-2.6.6-2.5 0-4-1.5-4.8-3.1h-8v6.7h-4z"></path></svg><span class="font-medium text-[14px] text-text-primary">Docker</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#4285F4" d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"></path></svg><span class="font-medium text-[14px] text-text-primary">Google Cloud Platform</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#F05032" d="M21.7 10.6L13.4 2.3a1.9 1.9 0 00-2.7 0L8.4 4.6l3.4 3.4a2.2 2.2 0 012.8 2.8l3.3 3.3a2.2 2.2 0 11-1.3 1.3l-3.1-3.1v4.8a2.2 2.2 0 11-1.8 0V12a2.2 2.2 0 01-1.2-2.9L7.1 5.8 2.3 10.6a1.9 1.9 0 000 2.7l8.3 8.3c.7.7 2 .7 2.7 0l8.4-8.3a1.9 1.9 0 000-2.7z"></path></svg><span class="font-medium text-[14px] text-text-primary">Git</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0 fill-current text-text-primary" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg><span class="font-medium text-[14px] text-text-primary">GitHub</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#FC6D26" d="M22.65 14.39L20.6 8.08a.9.9 0 00-1.7 0L17.2 13.5H6.8L5.1 8.08a.9.9 0 00-1.7 0L1.35 14.39a1.5 1.5 0 00.54 1.67L12 23.3l10.11-7.24a1.5 1.5 0 00.54-1.67z"></path></svg><span class="font-medium text-[14px] text-text-primary">GitLab</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#FCC624" d="M12 2a4.5 4.5 0 00-4.5 4.5c0 2.2 1.5 4 3.5 4.4V14H8a4 4 0 00-4 4v4h16v-4a4 4 0 00-4-4h-3v-3.1c2-.4 3.5-2.2 3.5-4.4A4.5 4.5 0 0012 2z"></path><circle cx="10.5" cy="6" r=".8" fill="#000"></circle><circle cx="13.5" cy="6" r=".8" fill="#000"></circle><ellipse cx="12" cy="7.5" rx="1" ry=".5" fill="#F37021"></ellipse></svg><span class="font-medium text-[14px] text-text-primary">Linux</span></div>
+        <div class="h-14 px-6 bg-white border border-border-subtle rounded-xl flex items-center gap-3.5 shadow-sm hover:shadow-md transition-all shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24"><path fill="#0A9EDC" d="M3 5h8v8H3V5z"></path><path fill="#FF6B6B" d="M13 5h8v8h-8V5z"></path><path fill="#00D26A" d="M3 15h8v4H3v-4z"></path><path fill="#FCC624" d="M13 15h8v4h-8v-4z"></path></svg><span class="font-medium text-[14px] text-text-primary">Pytest</span></div>
+      </div>
+    </div>
+  </div>
+</div></div>
+</section>
+</div>
+<!-- Interactive Terminal & Philosophy Section -->
+<section class="w-full bg-surface border-y border-border-subtle py-space-2xl">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Philosophy Left Narrative -->
+<div class="lg:col-span-5 flex flex-col gap-space-md"><div class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary tracking-widest uppercase font-semibold"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span>Systems Philosophy</div><h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Bridging In Silico Hypothesis &amp; Wet-Lab Reality</h2><p class="font-body-md text-body-md text-text-muted leading-relaxed">Drug discovery AI cannot remain an ungrounded benchmark exercise. Robust deep learning requires end-to-end telemetry: from custom CUDA kernels that accelerate conformer exploration to strict SLA inference servers running directly within biopharma discovery pipelines.</p><div class="p-4 bg-surface-subtle border border-border-subtle rounded-DEFAULT mt-2"><div class="font-label-code text-[11px] text-text-dim font-mono">CORE DIRECTIVE</div><p class="font-headline-sm text-[15px] text-text-primary mt-1 font-medium">“Treat scientific simulation as a distributed systems challenge — where latency, numeric precision, and reproducibility dictate biological validity.”</p></div></div>
+<!-- Terminal Widget Right Side -->
+<div class="lg:col-span-7 w-full bg-[var(--terminal-bg)] border border-border-active rounded-DEFAULT overflow-hidden shadow-sm">
+<!-- Terminal Titlebar -->
+<div class="flex items-center justify-between px-4 py-2.5 bg-surface border-b border-border-subtle">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#e4e4e7] dark:bg-[#3f3f46] border border-border-active"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#e4e4e7] dark:bg-[#3f3f46] border border-border-active"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#e4e4e7] dark:bg-[#3f3f46] border border-border-active"></span>
+<span class="font-label-code text-[11px] text-text-dim ml-2 font-mono">gpu-node-h100-cluster-uswest — zsh</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-code text-[10px] text-text-muted font-mono font-medium">CUDA 12.4 • Active</span>
 </div>
 </div>
-<!-- Main 2-Column Computational Workbench Canvas -->
+<!-- Terminal Content & Interactive Demo -->
+<div class="p-5 font-label-code text-label-code leading-relaxed font-mono space-y-3 bg-[var(--terminal-box)]">
+<div class="text-text-dim"># Real-time multi-step retrosynthesis query with stereochemical penalty</div>
+<div class="flex items-center gap-2 text-text-primary">
+<span class="text-primary font-semibold">$</span>
+<span class="text-text-primary font-medium">synthoretros predict --target FGFR3 --smiles "CC1=NC2=C(N1)C(=O)N(C2=O)C3=CC=CC=C3" --top-k 3</span>
+</div>
+<!-- Output stream block -->
+<div class="bg-[var(--terminal-card)] p-3 rounded border border-border-subtle space-y-1.5 text-[11px] text-text-muted shadow-xs">
+<div class="flex justify-between text-text-dim">
+<span class="">[1/3] Parsing SMILES into EGNN 3D geometric tensor...</span>
+<span class="text-emerald-600 dark:text-emerald-400 font-semibold">DONE (1.8ms)</span>
+</div>
+<div class="flex justify-between text-text-dim">
+<span class="">[2/3] Ray cluster dispatched beam search (beam_size=64)...</span>
+<span class="text-emerald-600 dark:text-emerald-400 font-semibold">DONE (8.4ms)</span>
+</div>
+<div class="flex justify-between text-text-dim">
+<span class="">[3/3] Ranking commercial building blocks via ZINC database...</span>
+<span class="text-emerald-600 dark:text-emerald-400 font-semibold">DONE (2.1ms)</span>
+</div>
+<div class="pt-2 border-t border-border-subtle text-text-primary">
+<span class="text-primary font-semibold">&gt; Route 1 Identified:</span> 98.4% feasible route • 4 linear steps • $14.20/gram est.
+              </div>
+<div class="text-text-dim pl-3">
+                • Precursor A: 2-aminopyrazine-3-carboxylic acid (CAS: 5424-01-1)<br>
+                • Reaction: Amide coupling via HATU / DIPEA (Yield: 91.2%, ee &gt; 99%)
+              </div>
+</div>
+<!-- Terminal Interactive Trigger line -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-2 text-text-dim">
+<span class="text-primary font-semibold">$</span>
+<span class="animate-pulse text-text-primary">_</span>
+</div>
+<button class="text-[11px] text-blue-500 hover:text-blue-400 transition-colors underline cursor-pointer font-medium" onclick="const out = document.getElementById('term-extra'); out.classList.toggle('hidden');">
+                [toggle telemetry logs]
+              </button>
+</div>
+<div class="hidden text-[11px] text-text-muted bg-[var(--terminal-card)] p-2.5 rounded border border-border-subtle shadow-xs" id="term-extra">
+              Triton Model Server: avg_inference_latency=12.4ms | VRAM_alloc=4.2GB/80GB | BatchSize=128 | FP8 Optimized
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Selected Systems & Projects Grid -->
+<section class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-3xl" id="selected-systems">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-space-xl border-b border-border-subtle gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary font-mono tracking-widest uppercase font-semibold">01 // PRODUCTION ARTIFACTS</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Selected Systems &amp; Research</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted max-w-md">
+        Six foundational platforms deployed across live drug discovery pipelines, high-throughput screening clusters, and computational chemistry workflows.
+      </p>
+</div>
+<!-- 6-Project Mosaic Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg pt-space-xl">
+<!-- Project 1: SynthoRetros -->
+<article class="flex flex-col justify-between p-space-xl bg-surface border border-border-subtle rounded-DEFAULT hover:border-primary/40 hover:shadow-[0_4px_20px_-4px_rgba(206,40,24,0.15)] transition-all duration-200 group shadow-xs">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-border-subtle">
+<span class="font-label-code text-label-code text-text-dim font-mono">SYS-01 • CHEM-AI</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 bg-badge-crimson-bg border border-badge-crimson-border rounded-full font-label-caps text-[10px] text-badge-crimson-text font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+              Live Pipeline
+            </span>
+</div>
+<div class="mt-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary group-hover:text-primary transition-colors">
+              SynthoRetros: AI-Guided Retrosynthesis Engine
+            </h3>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm leading-relaxed">
+              Transformer &amp; graph-based retrosynthesis prediction pipeline trained on 4M+ reaction paths, reducing chemical route discovery from weeks to minutes with stereo-selectivity scoring.
+            </p>
+</div>
+<!-- Architecture Highlight Snippet -->
+<div class="mt-space-md p-2.5 bg-surface-subtle border border-border-subtle rounded-DEFAULT font-label-code text-[11px] text-text-muted font-mono">
+            EGNN Encoder → Dual-Cross Attention → Beam Search (k=64)
+          </div>
+<!-- Benchmark Metrics Unit -->
+<div class="mt-space-md py-2 px-3 bg-surface-subtle rounded-DEFAULT border border-border-subtle flex items-center justify-between">
+<span class="font-label-caps text-[10px] text-text-muted uppercase font-medium">Benchmark</span>
+<span class="font-label-code text-[11px] text-text-primary font-mono font-semibold">94.2% top-10 acc • 12ms latency</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-border-subtle">
+<div class="flex flex-wrap gap-1.5 pb-space-md">
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">PyTorch Geometric</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Ray Cluster</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">FastAPI</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">CUDA</span>
+</div>
+<div class="flex items-center justify-between font-label-code text-label-code">
+<a class="text-text-primary hover:text-primary flex items-center gap-1 transition-colors font-medium" href="#">
+<span class="">View System Paper</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="text-text-dim">Prod v2.4</span>
+</div>
+</div>
+</article>
+<!-- Project 2: CentellaOrch -->
+<article class="flex flex-col justify-between p-space-xl bg-surface border border-border-subtle rounded-DEFAULT hover:border-blue-400/50 hover:shadow-[0_4px_20px_-4px_rgba(2,132,199,0.15)] transition-all duration-200 group shadow-xs">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-border-subtle">
+<span class="font-label-code text-label-code text-text-dim font-mono">SYS-02 • AGENTS</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 bg-secondary-badge-bg border border-secondary-badge-border rounded-full font-label-caps text-[10px] text-secondary-fixed-dim font-medium">
+              Enterprise
+            </span>
+</div>
+<div class="mt-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary group-hover:text-secondary-fixed-dim transition-colors">
+              CentellaOrch: Multi-LLM Drug Hypothesis Platform
+            </h3>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm leading-relaxed">
+              Production agentic system orchestrating ensemble domain models, PubMed literature synthesis, and patent validation for automated target prioritization and mechanism-of-action hypotheses.
+            </p>
+</div>
+<!-- Architecture Highlight Snippet -->
+<div class="mt-space-md p-2.5 bg-surface-subtle border border-border-subtle rounded-DEFAULT font-label-code text-[11px] text-text-muted font-mono">
+            PubMed Ingestion → Qdrant RAG → LangGraph CoT Verification
+          </div>
+<!-- Benchmark Metrics Unit -->
+<div class="mt-space-md py-2 px-3 bg-surface-subtle rounded-DEFAULT border border-border-subtle flex items-center justify-between">
+<span class="font-label-caps text-[10px] text-text-muted uppercase font-medium">Benchmark</span>
+<span class="font-label-code text-[11px] text-secondary-fixed-dim font-mono font-semibold">10x triage speed • 0 citations hallucinated</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-border-subtle">
+<div class="flex flex-wrap gap-1.5 pb-space-md">
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">LangGraph</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">vLLM</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Qdrant Vector DB</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Docker</span>
+</div>
+<div class="flex items-center justify-between font-label-code text-label-code">
+<a class="text-text-primary hover:text-secondary-fixed-dim flex items-center gap-1 transition-colors font-medium" href="#">
+<span class="">Architecture Spec</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="text-text-dim">Cluster SLA 99.9%</span>
+</div>
+</div>
+</article>
+<!-- Project 3: AuraDock -->
+<article class="flex flex-col justify-between p-space-xl bg-surface border border-border-subtle rounded-DEFAULT hover:border-primary/40 hover:shadow-[0_4px_20px_-4px_rgba(206,40,24,0.15)] transition-all duration-200 group shadow-xs">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-border-subtle">
+<span class="font-label-code text-label-code text-text-dim font-mono">SYS-03 • HIGH-PERF</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 bg-surface-subtle border border-border-subtle rounded-full font-label-caps text-[10px] text-text-muted font-medium">
+              GPU Cluster
+            </span>
+</div>
+<div class="mt-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary group-hover:text-primary transition-colors">
+              AuraDock: Distributed Molecular Docking API
+            </h3>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm leading-relaxed">
+              Cloud-native, GPU-accelerated binding affinity estimation and flexible molecular docking service supporting high-throughput virtual screening of billion-molecule combinatorial libraries.
+            </p>
+</div>
+<!-- Architecture Highlight Snippet -->
+<div class="mt-space-md p-2.5 bg-surface-subtle border border-border-subtle rounded-DEFAULT font-label-code text-[11px] text-text-muted font-mono">
+            Custom C++/CUDA Kernel → Triton gRPC → K8s Autoscaling
+          </div>
+<!-- Benchmark Metrics Unit -->
+<div class="mt-space-md py-2 px-3 bg-surface-subtle rounded-DEFAULT border border-border-subtle flex items-center justify-between">
+<span class="font-label-caps text-[10px] text-text-muted uppercase font-medium">Throughput</span>
+<span class="font-label-code text-[11px] text-text-primary font-mono font-semibold">250k conf/sec • $0.0004/run</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-border-subtle">
+<div class="flex flex-wrap gap-1.5 pb-space-md">
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">C++ / CUDA</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Triton</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Kubernetes</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">gRPC</span>
+</div>
+<div class="flex items-center justify-between font-label-code text-label-code">
+<a class="text-text-primary hover:text-primary flex items-center gap-1 transition-colors font-medium" href="#">
+<span class="">Benchmark Report</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="text-text-dim">128 H100s</span>
+</div>
+</div>
+</article>
+<!-- Project 4: HelixGen -->
+<article class="flex flex-col justify-between p-space-xl bg-surface border border-border-subtle rounded-DEFAULT hover:border-primary/40 hover:shadow-[0_4px_20px_-4px_rgba(206,40,24,0.15)] transition-all duration-200 group shadow-xs">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-border-subtle">
+<span class="font-label-code text-label-code text-text-dim font-mono">SYS-04 • GENERATIVE</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 bg-badge-crimson-bg border border-badge-crimson-border rounded-full font-label-caps text-[10px] text-badge-crimson-text font-medium">
+              Preclinical Validated
+            </span>
+</div>
+<div class="mt-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary group-hover:text-primary transition-colors">
+              HelixGen: Generative De Novo Drug Design Pipeline
+            </h3>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm leading-relaxed">
+              Diffusion model conditioned on target pocket geometries to generate novel drug-like 3D conformers with optimized ADMET profiles and sub-nanomolar predicted binding.
+            </p>
+</div>
+<!-- Architecture Highlight Snippet -->
+<div class="mt-space-md p-2.5 bg-surface-subtle border border-border-subtle rounded-DEFAULT font-label-code text-[11px] text-text-muted font-mono">
+            SE(3) Equivariant Diffusion → OpenMM Relaxation → ADMET Filter
+          </div>
+<!-- Benchmark Metrics Unit -->
+<div class="mt-space-md py-2 px-3 bg-surface-subtle rounded-DEFAULT border border-border-subtle flex items-center justify-between">
+<span class="font-label-caps text-[10px] text-text-muted uppercase font-medium">Validation</span>
+<span class="font-label-code text-[11px] text-text-primary font-mono font-semibold">88% QED &gt; 0.8 • 5 in-vitro leads</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-border-subtle">
+<div class="flex flex-wrap gap-1.5 pb-space-md">
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Equivariant Diffusion</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">RDKit</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">OpenMM</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">MLflow</span>
+</div>
+<div class="flex items-center justify-between font-label-code text-label-code">
+<a class="text-text-primary hover:text-primary flex items-center gap-1 transition-colors font-medium" href="#">
+<span class="">Experimental Data</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="text-text-dim">Patent Pending</span>
+</div>
+</div>
+</article>
+<!-- Project 5: BioFeature-Store -->
+<article class="flex flex-col justify-between p-space-xl bg-surface border border-border-subtle rounded-DEFAULT hover:border-blue-400/50 hover:shadow-[0_4px_20px_-4px_rgba(2,132,199,0.15)] transition-all duration-200 group shadow-xs">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-border-subtle">
+<span class="font-label-code text-label-code text-text-dim font-mono">SYS-05 • PLATFORM</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 bg-secondary-badge-bg border border-secondary-badge-border rounded-full font-label-caps text-[10px] text-secondary-fixed-dim font-medium">
+              High-Throughput
+            </span>
+</div>
+<div class="mt-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary group-hover:text-secondary-fixed-dim transition-colors">
+              BioFeature-Store: Real-Time Biochemical Feature Engine
+            </h3>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm leading-relaxed">
+              Enterprise low-latency feature store powering online inference across small-molecule assays, target binding embeddings, and cell morphology imaging embeddings.
+            </p>
+</div>
+<!-- Architecture Highlight Snippet -->
+<div class="mt-space-md p-2.5 bg-surface-subtle border border-border-subtle rounded-DEFAULT font-label-code text-[11px] text-text-muted font-mono">
+            Apache Kafka stream → Spark Streaming → Redis &amp; S3 Lake
+          </div>
+<!-- Benchmark Metrics Unit -->
+<div class="mt-space-md py-2 px-3 bg-surface-subtle rounded-DEFAULT border border-border-subtle flex items-center justify-between">
+<span class="font-label-caps text-[10px] text-text-muted uppercase font-medium">Latency / Scale</span>
+<span class="font-label-code text-[11px] text-secondary-fixed-dim font-mono font-semibold">&lt;5ms P99 • 15TB active store</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-border-subtle">
+<div class="flex flex-wrap gap-1.5 pb-space-md">
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Feast</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Redis Cluster</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Apache Spark</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">AWS EKS</span>
+</div>
+<div class="flex items-center justify-between font-label-code text-label-code">
+<a class="text-text-primary hover:text-secondary-fixed-dim flex items-center gap-1 transition-colors font-medium" href="#">
+<span class="">View Deployment Log</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="text-text-dim">Zero Drift</span>
+</div>
+</div>
+</article>
+<!-- Project 6: TorchADMET -->
+<article class="flex flex-col justify-between p-space-xl bg-surface border border-border-subtle rounded-DEFAULT hover:border-primary/40 hover:shadow-[0_4px_20px_-4px_rgba(206,40,24,0.15)] transition-all duration-200 group shadow-xs">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-border-subtle">
+<span class="font-label-code text-label-code text-text-dim font-mono">SYS-06 • MULTITASK</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 bg-surface-subtle border border-border-subtle rounded-full font-label-caps text-[10px] text-text-muted font-medium">
+              Open Source Tool
+            </span>
+</div>
+<div class="mt-space-md">
+<h3 class="font-headline-sm text-headline-sm text-text-primary group-hover:text-primary transition-colors">
+              TorchADMET: Multi-Task Toxicity &amp; Bioavailability Suite
+            </h3>
+<p class="font-body-md text-body-md text-text-muted mt-space-sm leading-relaxed">
+              Deep multitask graph neural network evaluating 42 ADMET pharmacological endpoints concurrently with calibrated epistemic uncertainty estimation.
+            </p>
+</div>
+<!-- Architecture Highlight Snippet -->
+<div class="mt-space-md p-2.5 bg-surface-subtle border border-border-subtle rounded-DEFAULT font-label-code text-[11px] text-text-muted font-mono">
+            DGL HeteroGNN → Uncertainty Calibration → TorchScript JIT
+          </div>
+<!-- Benchmark Metrics Unit -->
+<div class="mt-space-md py-2 px-3 bg-surface-subtle rounded-DEFAULT border border-border-subtle flex items-center justify-between">
+<span class="font-label-caps text-[10px] text-text-muted uppercase font-medium">Benchmark</span>
+<span class="font-label-code text-[11px] text-text-primary font-mono font-semibold">0.89 avg ROC-AUC Tox21/ClinTox</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md border-t border-border-subtle">
+<div class="flex flex-wrap gap-1.5 pb-space-md">
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">PyTorch</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">TorchScript</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">DGL</span>
+<span class="px-2 py-0.5 bg-surface-subtle border border-border-subtle text-text-muted font-label-code text-[11px] rounded-DEFAULT">Optuna</span>
+</div>
+<div class="flex items-center justify-between font-label-code text-label-code">
+<a class="text-text-primary hover:text-primary flex items-center gap-1 transition-colors font-medium" href="#">
+<span class="">GitHub Repository</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="text-text-dim">4.8k Stars</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Visual Computational Domain Feature Break -->
+<section class="w-full bg-surface border-y border-border-subtle py-space-2xl">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-6 relative overflow-hidden rounded-DEFAULT border border-border-subtle bg-slate-950 aspect-[16/10] flex items-center justify-center p-4 shadow-sm">
+<img class="w-full h-full object-cover rounded-DEFAULT opacity-90" data-alt="High-resolution technical visualization of 3D molecular graph neural network embeddings with luminous nodes, chemical bonds, and multi-dimensional latent feature vector representations" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7lTomVjbA6bHd9nIeKJxvjCXy39DRdPiceMaQSzhgnKJWRlAPWn52R-PZk3KzrpYH2zlc-xxegVhH7WKKYe0xoSWdGdBN2ELeoSidG9BzdKcBlTyYoEPBCZuBNCZFTyhYMkv1NEyvB3ZHPnCRIn2XKp4xLq3I7AVUy7x8WeTrLhU7a8B7OUso4IHG2t1-2bKWlLSUDDPHmBucYPZAI782V8KpBvpqwRB-UIo5X7EAXu3-VOoAF1R2cg">
+<div class="absolute bottom-3 left-3 bg-surface/95 backdrop-blur-md border border-border-subtle px-3 py-1.5 rounded-DEFAULT flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-code text-[11px] text-text-primary font-mono font-medium">SE(3) Equivariant Coordinate Map • Protein Pocket Alpha</span>
+</div>
+</div>
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="font-label-caps text-label-caps text-primary tracking-widest uppercase font-semibold">
+            Computational Rigor • Wet-Lab Feedback Loop
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">
+            From Synthetic Gradients to Validated Compounds
+          </h2>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed">
+            In silico predictions only matter when they translate to physiological affinity. All generative iterations feed directly into automated robotic assay arrays, generating active learning training signals that systematically compress discovery cycles from 4.5 years to under 9 months.
+          </p>
+<div class="grid grid-cols-2 gap-space-md pt-space-xs">
+<div class="p-3 bg-surface-subtle border border-border-subtle rounded-DEFAULT">
+<div class="font-headline-sm text-headline-sm text-text-primary font-semibold">0.14 nM</div>
+<div class="font-label-caps text-[10px] text-text-muted uppercase mt-1 font-medium">Lead Ki Affinity</div>
+</div>
+<div class="p-3 bg-surface-subtle border border-border-subtle rounded-DEFAULT">
+<div class="font-headline-sm text-headline-sm text-text-primary font-semibold">100%</div>
+<div class="font-label-caps text-[10px] text-text-muted uppercase mt-1 font-medium">Stereochemical Fidelity</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Engineering Skills & Technical Stack -->
+<section class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-3xl" id="stack-and-skills">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-space-xl border-b border-border-subtle gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim font-mono tracking-widest uppercase font-semibold">02 // CAPABILITIES MATRIX</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Technical Stack &amp; Core Tooling</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted max-w-md">
+        Proven production stack honed over 7+ years of building low-latency inference engines and high-throughput computational biology pipelines.
+      </p>
+</div>
+<!-- 4-Column Structured Matrix -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg pt-space-xl">
+<!-- Col 1: Deep Learning & Generative -->
+<div class="p-space-lg bg-surface border border-border-subtle rounded-DEFAULT flex flex-col justify-between shadow-xs">
+<div>
+<div class="flex items-center gap-2 pb-space-md border-b border-border-subtle text-primary">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+<span class="font-headline-sm text-[16px] text-text-primary font-medium">Deep Learning &amp; Generative</span>
+</div>
+<ul class="mt-space-md space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Geometric Deep Learning &amp; Equivariant GNNs</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">3D Molecular Diffusion Models</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">SE(3) Transformers &amp; EGNNs</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Variational Autoencoders &amp; Latent Spaces</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Multitask Uncertainty Calibration</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-border-subtle font-label-code text-[11px] text-text-muted font-medium">
+          PyTorch • PyG • DGL • RDKit
+        </div>
+</div>
+<!-- Col 2: LLM Engineering & Agents -->
+<div class="p-space-lg bg-surface border border-border-subtle rounded-DEFAULT flex flex-col justify-between shadow-xs">
+<div>
+<div class="flex items-center gap-2 pb-space-md border-b border-border-subtle text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]">psychology</span>
+<span class="font-headline-sm text-[16px] text-text-primary font-medium">LLM Engineering &amp; Agents</span>
+</div>
+<ul class="mt-space-md space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="text-secondary-fixed-dim font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Agentic Orchestration (LangGraph, AutoGen)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-secondary-fixed-dim font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Tool Use &amp; Complex Function Calling</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-secondary-fixed-dim font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Dense RAG &amp; Hybrid Sparse Retrieval</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-secondary-fixed-dim font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Parameter-Efficient Fine-Tuning (LoRA / QLoRA)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-secondary-fixed-dim font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Quantization &amp; Serving (AWQ, vLLM, SGLang)</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-border-subtle font-label-code text-[11px] text-text-muted font-medium">
+          vLLM • LangGraph • Qdrant • HuggingFace
+        </div>
+</div>
+<!-- Col 3: MLOps & Production Systems -->
+<div class="p-space-lg bg-surface border border-border-subtle rounded-DEFAULT flex flex-col justify-between shadow-xs">
+<div>
+<div class="flex items-center gap-2 pb-space-md border-b border-border-subtle text-text-primary">
+<span class="material-symbols-outlined text-[20px]">precision_manufacturing</span>
+<span class="font-headline-sm text-[16px] text-text-primary font-medium">MLOps &amp; Infrastructure</span>
+</div>
+<ul class="mt-space-md space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="text-text-muted font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Triton Inference Server Deployment</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-text-muted font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Kubernetes &amp; Slurm Cluster Scheduling</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-text-muted font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Ray Distributed Training &amp; HyperOpt</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-text-muted font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">MLflow Model Registry &amp; DVC Versioning</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-text-muted font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">Real-Time Drift &amp; Outlier Telemetry</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-border-subtle font-label-code text-[11px] text-text-muted font-medium">
+          K8s • Slurm • Ray • Triton • MLflow
+        </div>
+</div>
+<!-- Col 4: Infrastructure & High-Perf -->
+<div class="p-space-lg bg-surface border border-border-subtle rounded-DEFAULT flex flex-col justify-between shadow-xs">
+<div>
+<div class="flex items-center gap-2 pb-space-md border-b border-border-subtle text-primary">
+<span class="material-symbols-outlined text-[20px]">memory</span>
+<span class="font-headline-sm text-[16px] text-text-primary font-medium">High-Perf &amp; Backend</span>
+</div>
+<ul class="mt-space-md space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">CUDA Kernel Profiling &amp; Optimization</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">gRPC Services &amp; Protobuf Serialization</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">PyTorch C++ / LibTorch Extensions</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">AWS Cloud: SageMaker, EKS, ParallelCluster</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-xs mt-0.5 font-bold">&gt;</span>
+<span class="">PostgreSQL &amp; Redis Memory Fabrics</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-border-subtle font-label-code text-[11px] text-text-muted font-medium">
+          CUDA • C++20 • Python • AWS • Redis
+        </div>
+</div>
+</div>
+</section>
+<!-- 4. Experience & Track Record -->
+<section class="w-full bg-surface border-y border-border-subtle py-space-3xl" id="experience">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-space-xl border-b border-border-subtle gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary font-mono tracking-widest uppercase font-semibold">03 // TRACK RECORD</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Engineering Experience</h2>
+</div>
+<div class="font-label-code text-label-code text-text-muted">
+          San Francisco, CA • Full-Time Technical Leadership
+        </div>
+</div>
+<!-- Experience Timeline List -->
+<div class="flex flex-col divide-y divide-border-subtle">
+<!-- Role 1: Current -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md group hover:bg-surface-subtle transition-colors p-4 -mx-4 rounded-DEFAULT">
+<div class="lg:col-span-3 flex flex-col gap-1">
+<span class="font-label-code text-label-code text-primary font-mono font-medium">2022 — PRESENT</span>
+<span class="font-label-caps text-[11px] text-text-dim uppercase">San Francisco / Hybrid</span>
+<div class="inline-flex items-center gap-1.5 mt-2 px-2 py-0.5 bg-badge-crimson-bg border border-badge-crimson-border rounded-full w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-caps text-[10px] text-badge-crimson-text font-medium">Active Staff Scope</span>
+</div>
+</div>
+<div class="lg:col-span-9 flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-baseline justify-between gap-2">
+<h3 class="font-headline-sm text-headline-sm text-text-primary">
+                Staff AI/ML Engineer <span class="text-text-muted font-normal">• Centella AI Therapeutics</span>
+</h3>
+<span class="font-label-code text-[11px] text-secondary-fixed-dim font-mono font-medium">Core Discovery Platform</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Leading the Core AI Platform team architecting enterprise generative discovery infrastructure. Designed distributed generative modeling workflows that identified 2 novel kinase inhibitors currently advancing through preclinical in-vivo assays.
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+<div class="flex items-start gap-2 text-body-sm text-text-muted">
+<span class="text-secondary-fixed-dim font-mono font-semibold">→</span>
+<span class="">Scaled multi-node model pretraining across a 128x NVIDIA H100 GPU cluster with Megatron-LM and Slurm.</span>
+</div>
+<div class="flex items-start gap-2 text-body-sm text-text-muted">
+<span class="text-secondary-fixed-dim font-mono font-semibold">→</span>
+<span class="">Architected zero-downtime inference gateways on AWS EKS serving 18 production ML services.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Role 2: Previous -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md group hover:bg-surface-subtle transition-colors p-4 -mx-4 rounded-DEFAULT">
+<div class="lg:col-span-3 flex flex-col gap-1">
+<span class="font-label-code text-label-code text-text-muted font-mono font-medium">2020 — 2022</span>
+<span class="font-label-caps text-[11px] text-text-dim uppercase">Boston, MA / Remote</span>
+</div>
+<div class="lg:col-span-9 flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-baseline justify-between gap-2">
+<h3 class="font-headline-sm text-headline-sm text-text-primary">
+                Senior Machine Learning Engineer <span class="text-text-muted font-normal">• BioGraph Laboratories</span>
+</h3>
+<span class="font-label-code text-[11px] text-text-dim font-mono">Virtual Screening Team</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Engineered high-throughput screening models and graph representation pipelines for small-molecule chemical libraries. Reduced compute cost per docking iteration by 68% using Triton dynamic batching and mixed-precision quantization.
+            </p>
+<div class="flex items-start gap-2 text-body-sm text-text-muted pt-1">
+<span class="text-text-dim font-mono">→</span>
+<span class="">Co-authored internally adopted molecular featurization standard adopted by 40+ computational chemists.</span>
+</div>
+</div>
+</div>
+<!-- Role 3: Earlier -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md group hover:bg-surface-subtle transition-colors p-4 -mx-4 rounded-DEFAULT">
+<div class="lg:col-span-3 flex flex-col gap-1">
+<span class="font-label-code text-label-code text-text-muted font-mono font-medium">2018 — 2020</span>
+<span class="font-label-caps text-[11px] text-text-dim uppercase">San Jose, CA</span>
+</div>
+<div class="lg:col-span-9 flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-baseline justify-between gap-2">
+<h3 class="font-headline-sm text-headline-sm text-text-primary">
+                AI Research Engineer / Applied Scientist <span class="text-text-muted font-normal">• DeepNexus Research</span>
+</h3>
+<span class="font-label-code text-[11px] text-text-dim font-mono">Foundational Models</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Researched self-supervised representation learning on high-content microscopy imagery and bio-signals. Built the baseline image segmentation models for phenotypic cell morphology profiling.
+            </p>
+</div>
+</div>
+<!-- Education & Academic Foundation -->
+<div class="py-space-lg grid grid-cols-1 lg:grid-cols-12 gap-space-md p-4 -mx-4 rounded-DEFAULT bg-surface-subtle">
+<div class="lg:col-span-3 flex flex-col gap-1">
+<span class="font-label-code text-label-code text-text-dim font-mono uppercase font-semibold">Education</span>
+<span class="font-label-caps text-[11px] text-secondary-fixed-dim font-semibold">Focus: ML &amp; Bio</span>
+</div>
+<div class="lg:col-span-9 flex flex-col gap-1">
+<div class="font-headline-sm text-[16px] text-text-primary font-medium">
+              M.S. in Computer Science • Machine Learning &amp; Computational Biology Focus
+            </div>
+<p class="font-body-sm text-body-sm text-text-muted">
+              Graduate thesis on equivariant message passing neural networks applied to flexible protein-ligand docking conformations.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section><section class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-3xl" id="cover-letter"><div class="flex flex-col md:flex-row md:items-end justify-between pb-space-xl border-b border-border-subtle gap-space-md"><div class="flex flex-col gap-1"><span class="font-label-caps text-label-caps text-primary font-mono tracking-widest uppercase font-semibold">04 // APPLICATION DOSSIER</span><h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Technical Cover Letter</h2></div><div class="flex items-center gap-2"><button class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-surface border border-border-subtle rounded-DEFAULT font-label-code text-label-code text-text-muted hover:text-text-primary hover:border-border-active transition-colors shadow-xs cursor-pointer" onclick="navigator.clipboard.writeText(document.getElementById('cover-letter-body').innerText); const self = this.querySelector('span:last-child'); self.innerText = 'Copied!'; setTimeout(() =&gt; self.innerText = 'Copy Document', 2000);"><span class="material-symbols-outlined text-[16px] text-primary">content_copy</span><span class="">Copy Document</span></button><a class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-text-primary text-surface font-label-code text-label-code font-medium rounded-DEFAULT hover:bg-primary transition-colors shadow-sm" href="#contact"><span class="material-symbols-outlined text-[16px]">send</span><span class="">Direct Inquiry</span></a></div></div><div class="mt-space-xl bg-surface border border-border-subtle rounded-DEFAULT shadow-sm overflow-hidden"><div class="p-space-lg sm:p-space-xl border-b border-border-subtle bg-surface-subtle"><div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-space-md"><div class="flex flex-col gap-1"><div class="flex items-center gap-2"><h3 class="font-headline-md text-headline-md text-text-primary font-semibold">Pavan Reddy</h3><span class="font-label-code text-[11px] text-primary uppercase tracking-wider px-2 py-0.5 bg-badge-crimson-bg border border-badge-crimson-border rounded-DEFAULT font-medium">Staff AI/ML Engineer</span></div><p class="font-body-sm text-body-sm text-text-muted">Distributed Inference Architectures • Geometric Foundation Models • Computational Biology</p></div><div class="flex flex-wrap items-center gap-space-md font-label-code text-label-code text-text-muted"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-text-dim">location_on</span><span class="">San Francisco, CA (Hybrid / Remote)</span></div><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-text-dim">mail</span><span class="text-text-primary font-mono">pavan.reddy@example.com</span></div></div></div></div><div class="p-space-lg sm:p-space-xl space-y-6 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="cover-letter-body"><div class="flex flex-col sm:flex-row sm:items-baseline justify-between border-b border-border-subtle pb-4 gap-2 font-label-code text-label-code text-text-muted"><div><span class="text-text-dim">TO:</span> <span class="text-text-primary font-medium">Engineering Hiring Committee &amp; Technical Leadership</span><br><span class="text-text-dim">RE:</span> <span class="text-text-primary font-medium">Staff / Principal AI/ML Engineer — Molecular Generative Systems &amp; Core Platform</span></div><div class="font-mono text-text-dim">October 2024 / Updated Dossier</div></div><p class="text-text-primary font-medium">Dear Engineering &amp; Scientific Leadership,</p><p class="">I am writing to express my focused interest in architecting frontier foundation models and scalable ML infrastructure. Over the past 7+ years bridging machine learning systems and computational chemistry, my focus has remained constant: transforming complex, low-signal biological phenomena into high-throughput, numerically rigorous generative architectures that reliably transition from in silico simulations to physical, wet-lab assay validation.</p><p class="">Currently as Staff AI/ML Engineer at Centella AI Therapeutics, I lead the core platform team responsible for distributed inference and large-scale model orchestration. In this capacity, I spearheaded the distributed pretraining of equivariant graph transformers across a 128x NVIDIA H100 cluster with Megatron-LM and Slurm, cutting screening turnaround from weeks to minutes while delivering sub-10ms Triton kernel latencies.</p><div class="grid grid-cols-1 md:grid-cols-3 gap-space-md my-space-md"><div class="p-4 bg-surface-subtle border border-border-subtle rounded-DEFAULT"><div class="font-label-caps text-[10px] text-primary uppercase font-bold tracking-wider">Pillar I // Distributed Training</div><div class="font-headline-sm text-[16px] text-text-primary font-semibold mt-1">Multi-Node Cluster Scale</div><p class="font-body-sm text-body-sm text-text-muted mt-2">Scaled SE(3) diffusion models and EGNN backbones over 120M+ virtual molecules with 4x screening speedup via parallelized CUDA batching.</p></div><div class="p-4 bg-surface-subtle border border-border-subtle rounded-DEFAULT"><div class="font-label-caps text-[10px] text-secondary-fixed-dim uppercase font-bold tracking-wider">Pillar II // Production Serving</div><div class="font-headline-sm text-[16px] text-text-primary font-semibold mt-1">Strict Low Latency &amp; 99.9% SLA</div><p class="font-body-sm text-body-sm text-text-muted mt-2">Engineered zero-downtime Triton/gRPC gateways on AWS EKS serving 18 production microservices with &lt;5ms P99 latency on active stores.</p></div><div class="p-4 bg-surface-subtle border border-border-subtle rounded-DEFAULT"><div class="font-label-caps text-[10px] text-text-primary uppercase font-bold tracking-wider">Pillar III // Biological Rigor</div><div class="font-headline-sm text-[16px] text-text-primary font-semibold mt-1">Wet-Lab Validation Loop</div><p class="font-body-sm text-body-sm text-text-muted mt-2">Designed generative pipelines yielding 2 novel kinase inhibitors with 0.14 nM affinity currently advancing through preclinical in-vivo assays.</p></div></div><p class="">What distinguishes my work is an uncompromising adherence to operational resilience. Production AI is 10% model architecture and 90% data infrastructure, deterministic drift monitoring, and epistemic uncertainty calibration. Whether optimizing Triton model servers, writing custom PyTorch C++ extensions, or directing multi-agent RAG pipelines for target hypothesis discovery, I emphasize zero-downtime, auditable artifacts that empower research chemists and ML researchers alike.</p><p class="">I would welcome the opportunity to discuss how my background in distributed systems, geometric deep learning, and staff technical leadership can help accelerate your foundational AI roadmap.</p><div class="pt-4 border-t border-border-subtle flex flex-col gap-2"><p class="text-text-primary font-medium mb-1">Sincerely,</p><div class="font-headline-sm text-headline-sm text-text-primary font-semibold tracking-tight">Pavan Reddy</div><div class="font-label-code text-body-sm text-text-muted">Staff AI/ML Engineer • Molecular Discovery &amp; Distributed Inference</div><div class="flex items-center gap-4 text-xs font-mono text-text-dim pt-2"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-emerald-600">verified</span> Verified Application Artifact</span><span class="">•</span><span class="">Checksum: 0x9f4a21...h100</span><span class="">•</span><span class="">San Francisco, CA</span></div></div></div></div></section>
+<!-- 5. Contact & Collaboration Section -->
+<section class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-3xl" id="contact">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
-<!-- LEFT COLUMN: 3D Structure Viewer & Stage (8 Cols ~65%) -->
-<div class="lg:col-span-8 flex flex-col gap-space-md">
-<!-- 3D Viewer Main Card -->
-<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden relative border border-surface-container"><div class="h-14 px-space-md flex items-center justify-between bg-surface-container-lowest border-b border-surface-container/50"><div class="flex items-center gap-space-md"><div class="relative inline-flex items-center"><select class="bg-surface-container-low text-on-surface font-body-sm text-body-sm pl-3 pr-8 py-1.5 rounded-lg focus:outline-none cursor-pointer appearance-none"><option selected="">Cartoon</option><option>Ball-and-stick</option><option>Sphere (VDW)</option><option>Wireframe</option></select><span class="material-symbols-outlined absolute right-2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span></div><div class="flex items-center gap-2"><span class="text-body-sm font-medium text-on-surface-variant">Surface</span><button class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-mono-sm cursor-pointer" type="button"><span class="w-3 h-3 rounded-full bg-surface-container-lowest shadow-xs"></span><span class="">OFF</span></button></div></div><div class="flex items-center gap-space-sm"><button class="text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors" type="button">Center</button><span class="text-outline-variant">•</span><button class="text-on-surface-variant hover:text-on-surface text-body-sm font-body-sm transition-colors" type="button">Reset</button></div></div><div class="w-full h-[540px] bg-surface-container-lowest flex flex-col items-center justify-center gap-space-sm p-space-xl"><div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center text-outline-variant"><span class="material-symbols-outlined text-[36px]">grain</span></div><p class="text-body-md text-on-surface-variant text-center font-normal">Load a structure to preview it here.</p></div></div>
-<!-- Secondary Biophysical Overview Card: Solvation Preview & Force Field Matrix -->
+<!-- Left Column: Engagement Narrative -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary tracking-widest uppercase font-semibold">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span>
+          Direct Collaboration
+        </div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">
+          Let's Build Resilient AI Systems.
+        </h2>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed">
+          Open to technical advisory on AI platform infrastructure, scientific foundation models, and select staff engineering consultations for drug discovery and deep-tech teams.
+        </p>
+<!-- Direct Email Card -->
+<div class="p-4 bg-surface border border-border-subtle rounded-DEFAULT mt-space-sm shadow-xs">
+<span class="font-label-caps text-[10px] text-text-dim uppercase tracking-wider font-semibold">Direct Inbox</span>
+<div class="flex items-center justify-between gap-3 mt-1.5">
+<span class="font-label-code text-label-code text-text-primary font-medium select-all">pavan.reddy@example.com</span>
+<button class="px-2.5 py-1 bg-surface-subtle border border-border-active rounded-DEFAULT font-label-code text-[11px] text-text-primary hover:border-primary transition-colors cursor-pointer" id="card-copy-btn" onclick="navigator.clipboard.writeText('pavan.reddy@example.com'); const btn = document.getElementById('card-copy-btn'); btn.innerText = 'Copied!'; setTimeout(() =&gt; btn.innerText = 'Copy', 2000);">
+              Copy
+            </button>
 </div>
-<!-- RIGHT COLUMN: Setup & Parameter Pipeline Cards (4 Cols ~35%, ~380px fixed-feel) -->
-<div class="lg:col-span-4 flex flex-col gap-space-md w-full"><div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md border border-surface-container"><div class="flex flex-col gap-space-xxs"><div class="flex items-center justify-between"><span class="font-title-sm text-title-sm text-on-surface">Structure Input Mode</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Stage 1 of 3</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Select your input structure pipeline.</span></div><div class="p-1 rounded-xl bg-surface-container-low flex items-center gap-1"><button class="flex-1 py-1.5 px-2 rounded-lg bg-[#eff4ff] text-[#2f5aef] font-body-sm text-body-sm font-medium text-center transition-all" id="tab-prot-lig" type="button">Protein + Ligand</button><button class="flex-1 py-1.5 px-2 rounded-lg text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all text-center" id="tab-complex" type="button">Complex</button><button class="flex-1 py-1.5 px-2 rounded-lg text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all text-center" id="tab-rcsb" type="button">RCSB PDB</button></div></div><div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg border border-surface-container"><div class="flex flex-col"><span class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider mb-2">Protein</span><div class="w-full h-[130px] border-2 border-dashed border-outline-variant/60 hover:border-primary/50 bg-surface-container-low/50 hover:bg-surface-container-low rounded-2xl flex flex-col items-center justify-center p-4 text-center transition cursor-pointer group"><div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant group-hover:text-primary transition-colors shadow-xs"><span class="material-symbols-outlined text-[20px]">upload</span></div><span class="text-body-sm font-semibold text-on-surface mt-2">Upload Protein Structure</span><span class="text-[11px] text-on-surface-variant mt-0.5 font-mono-sm">PDB, mmCIF, PDBQT</span></div></div><div class="flex flex-col"><span class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider mb-2">Ligand</span><div class="w-full h-[130px] border-2 border-dashed border-outline-variant/60 hover:border-primary/50 bg-surface-container-low/50 hover:bg-surface-container-low rounded-2xl flex flex-col items-center justify-center p-4 text-center transition cursor-pointer group"><div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant group-hover:text-primary transition-colors shadow-xs"><span class="material-symbols-outlined text-[20px]">upload</span></div><span class="text-body-sm font-semibold text-on-surface mt-2">Upload Ligand Structure</span><span class="text-[11px] text-on-surface-variant mt-0.5 font-mono-sm">SDF, MOL2, PDBQT</span></div></div><div class="pt-space-xs flex flex-col gap-space-sm"><button class="w-full py-3.5 px-4 rounded-xl bg-primary-fixed-dim text-on-primary font-title-sm text-body-md cursor-not-allowed shadow-none flex items-center justify-center gap-2" disabled="" type="button"><span class="">Prepare Simulation</span><span class="material-symbols-outlined text-[18px]">arrow_forward</span></button><p class="text-[12px] text-on-surface-variant text-center">Upload both a protein and a ligand structure to continue.</p></div></div><div class="px-space-md py-space-xs rounded-lg bg-surface-container-low flex items-center justify-between text-on-surface-variant font-mono-sm text-[11px]"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">lock</span> Encrypted Enclave Compute</span><span class="">Awaiting Input</span></div></div>
+</div>
+<!-- Outbound Social / Network Links -->
+<div class="flex flex-wrap gap-2 pt-2">
+<a class="px-3 py-1.5 bg-surface border border-border-subtle hover:border-border-active rounded-DEFAULT font-label-code text-label-code text-text-muted hover:text-text-primary flex items-center gap-1.5 transition-colors shadow-xs" href="#">
+<span class="">GitHub</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<a class="px-3 py-1.5 bg-surface border border-border-subtle hover:border-border-active rounded-DEFAULT font-label-code text-label-code text-text-muted hover:text-text-primary flex items-center gap-1.5 transition-colors shadow-xs" href="#">
+<span class="">LinkedIn</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<a class="px-3 py-1.5 bg-surface border border-border-subtle hover:border-border-active rounded-DEFAULT font-label-code text-label-code text-text-muted hover:text-text-primary flex items-center gap-1.5 transition-colors shadow-xs" href="#">
+<span class="">Google Scholar</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<a class="px-3 py-1.5 bg-surface border border-border-subtle hover:border-border-active rounded-DEFAULT font-label-code text-label-code text-text-muted hover:text-text-primary flex items-center gap-1.5 transition-colors shadow-xs" href="#">
+<span class="">X / Twitter</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
 </div>
 </div>
+<!-- Right Column: Interactive Quick Message / Advisory Dispatch -->
+<div class="lg:col-span-7 bg-surface border border-border-subtle rounded-DEFAULT p-space-xl shadow-sm">
+<form class="flex flex-col gap-space-md" onsubmit="event.preventDefault(); const res = document.getElementById('msg-status'); res.classList.remove('hidden'); this.reset();">
+<div class="flex items-center justify-between pb-space-sm border-b border-border-subtle">
+<span class="font-headline-sm text-headline-sm text-text-primary">Send Technical Inquiry</span>
+<span class="font-label-code text-[11px] text-secondary-fixed-dim font-mono font-medium">Response ~24h</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-text-muted font-mono font-medium">NAME / AFFILIATION</label>
+<input class="w-full bg-surface-subtle border border-border-active px-3 py-2 text-text-primary placeholder:text-text-dim text-body-sm rounded-DEFAULT focus:outline-none focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="e.g. Dr. Jane Smith, Genentech" required="" type="text">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-text-muted font-mono font-medium">EMAIL ADDRESS</label>
+<input class="w-full bg-surface-subtle border border-border-active px-3 py-2 text-text-primary placeholder:text-text-dim text-body-sm rounded-DEFAULT focus:outline-none focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="jane.smith@domain.com" required="" type="email">
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-text-muted font-mono font-medium">ENGAGEMENT TOPIC</label>
+<select class="w-full bg-surface-subtle border border-border-active px-3 py-2 text-text-primary text-body-sm rounded-DEFAULT focus:outline-none focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all">
+<option>Platform Advisory / Technical Diligence</option>
+<option>Staff / Principal Engineering Role</option>
+<option>Research Collaboration / Paper Query</option>
+<option>Keynote or Guest Seminar</option>
+<option>Other Exploration</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-code text-label-code text-text-muted font-mono font-medium">PROJECT BRIEF / CONTEXT</label>
+<textarea class="w-full bg-surface-subtle border border-border-active p-3 text-text-primary placeholder:text-text-dim text-body-sm rounded-DEFAULT focus:outline-none focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none" placeholder="Describe your computational bottleneck, architectural query, or platform requirements..." required="" rows="4"></textarea>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-code text-[11px] text-text-dim font-mono">Encrypted dispatch directly to primary inbox.</span>
+<button class="px-5 py-2.5 bg-text-primary text-surface hover:bg-primary transition-colors font-body-sm text-body-sm font-medium rounded-DEFAULT flex items-center gap-2 shadow-sm" type="submit">
+<span class="">Transmit Message</span>
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</div>
+<!-- Success Alert -->
+<div class="hidden p-3 bg-secondary-badge-bg border border-secondary-badge-border rounded-DEFAULT text-secondary-fixed-dim font-label-code text-label-code flex items-center gap-2" id="msg-status">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="">Transmission received. Pavan will review and follow up within 24 hours.</span>
+</div>
+</form>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface border-t border-border-subtle mt-space-3xl"><div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-2xl"><div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg pb-space-xl border-b border-border-subtle"><div class="flex flex-col gap-space-xs"><div class="flex items-center gap-2 mb-1"><img alt="Pavan Reddy Logo" class="logo-theme w-7 h-7 rounded-DEFAULT object-contain border border-border-active bg-white p-0.5 shadow-xs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDysmr7G3oIruxRx80em-kqb891-bbD5lXbcjUUBc1LZ-nv-0qYmFN611pILov8F0mMFfvSXoa5laCvi8h7Oen6snbbTi1wgoTZGRF6jAqiPdd5NvNGgD4agEZdR1WdrpSp6WXhrYJYBl3XZ8c4IbMRnAD_GLY43_irDH2VaYwXphPUEUE_BOcx-nDYnF0zbfNJFLai8O5LtZw7756ruJaD6vEu9L5rFQCdMZrbsVY-Kb1dCYuztWFloRDISHpfv4PaYi4"></div><span class="font-headline-sm text-headline-sm text-text-primary">Pavan Reddy</span><span class="font-body-sm text-body-sm text-text-muted">AI/ML Engineer &amp; Systems Researcher</span></div><div class="flex flex-wrap items-center gap-space-md font-label-code text-label-code text-text-muted"><div class="flex items-center gap-1.5 bg-surface-subtle px-3 py-1.5 rounded-DEFAULT border border-border-subtle"><span class="material-symbols-outlined text-[14px] text-text-dim">schedule</span><span class="">San Francisco, CA</span><span class="text-border-active">•</span><span class="text-text-primary font-medium">PST / UTC-8</span></div><div class="flex items-center gap-1.5 bg-surface-subtle px-3 py-1.5 rounded-DEFAULT border border-border-subtle"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span><span class="text-text-primary font-medium">Telemetry Live</span></div></div></div><div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md pt-space-lg font-body-sm text-body-sm text-text-muted"><div class="flex flex-wrap items-center gap-2 sm:gap-3"><a class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface border border-border-subtle rounded-DEFAULT text-text-primary hover:border-text-primary transition-all duration-150 shadow-xs group" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="w-4 h-4 text-text-primary fill-current transition-transform group-hover:scale-105" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg><span class="font-label-code text-body-sm font-medium">GitHub</span></a><a class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface border border-border-subtle rounded-DEFAULT text-text-primary hover:border-[#0A66C2] transition-all duration-150 shadow-xs group" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="w-4 h-4 shrink-0 transition-transform group-hover:scale-105" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0A66C2"></rect><path fill="#ffffff" d="M5.5 8.5h3v11h-3v-11zm1.5-5.5a1.75 1.75 0 100 3.5 1.75 1.75 0 000-3.5zm4.5 5.5h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19.5h-3v-5.24c0-1.25-.02-2.86-1.74-2.86-1.74 0-2.01 1.36-2.01 2.77V19.5h-3v-11z"></path></svg><span class="font-label-code text-body-sm font-medium group-hover:text-[#0A66C2] transition-colors">LinkedIn</span></a><a class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface border border-border-subtle rounded-DEFAULT text-text-primary hover:border-[#4285F4] transition-all duration-150 shadow-xs group" href="#" aria-label="Google Scholar"><svg class="w-4 h-4 shrink-0 transition-transform group-hover:scale-105" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"></path><path fill="#3367D6" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"></path></svg><span class="font-label-code text-body-sm font-medium group-hover:text-[#4285F4] transition-colors">Scholar</span></a><a class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface border border-border-subtle rounded-DEFAULT text-text-primary hover:border-[#EA4335] transition-all duration-150 shadow-xs group" href="mailto:pavan.reddy@example.com" aria-label="Email (Gmail)"><svg class="w-4 h-4 shrink-0 transition-transform group-hover:scale-105" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M2 6.5C2 5.12 3.12 4 4.5 4h1.2v7.2L2 8.5V6.5z"></path><path fill="#EA4335" d="M5.7 4h12.6L12 9.2 5.7 4z"></path><path fill="#FBBC04" d="M22 6.5v2L18.3 11.2V4h1.2C20.88 4 22 5.12 22 6.5z"></path><path fill="#34A853" d="M2 8.5V18c0 1.1.9 2 2 2h3.7v-8.8L2 8.5z"></path><path fill="#4285F4" d="M16.3 11.2V20H20c1.1 0 2-.9 2-2V8.5l-5.7 2.7z"></path></svg><span class="font-label-code text-body-sm font-medium group-hover:text-[#EA4335] transition-colors">Gmail</span></a></div><div class="flex items-center gap-space-lg w-full sm:w-auto justify-between sm:justify-end"><span class="font-label-code text-label-code text-text-dim">© 2025 Pavan Reddy. All rights reserved.</span><a class="flex items-center gap-1 font-label-code text-label-code text-text-muted hover:text-text-primary transition-colors group font-medium" href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;"><span class="group-hover:-translate-y-0.5 transition-transform material-symbols-outlined text-[16px]">arrow_upward</span><span class="">Back to top</span></a></div></div></div></footer>
 <script>
-  // Interactive micro-state toggle handling
-  document.addEventListener('DOMContentLoaded', () => {
-    // Mode selector tab transitions
-    const tabs = ['tab-prot-lig', 'tab-complex', 'tab-rcsb'];
-    tabs.forEach(tabId => {
-      const el = document.getElementById(tabId);
-      if (!el) return;
-      el.addEventListener('click', () => {
-        tabs.forEach(id => {
-          const t = document.getElementById(id);
-          if (t) {
-            t.className = "flex-1 py-1.5 px-2 rounded-lg text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all text-center";
-          }
-        });
-        el.className = "flex-1 py-1.5 px-2 rounded-lg bg-surface-container-lowest text-primary font-body-sm text-body-sm font-semibold shadow-sm text-center transition-all";
-      });
-    });
+  (function() {
+    const root = document.getElementById('theme-root');
+    const toggleBtn = document.getElementById('theme-toggle-btn');
+    const sunIcon = document.getElementById('sun-icon');
+    const moonIcon = document.getElementById('moon-icon');
 
-    // Solvation Box toggle handling
-    const boxToggleBtn = document.getElementById('box-toggle-btn');
-    let boxVisible = true;
-    if (boxToggleBtn) {
-      boxToggleBtn.addEventListener('click', () => {
-        boxVisible = !boxVisible;
-        if (typeof window.__toggleSolvationBox === 'function') {
-          window.__toggleSolvationBox(boxVisible);
+    function applyTheme(isDark) {
+      if (isDark) {
+        root.classList.remove('light');
+        root.classList.add('dark');
+        if (sunIcon && moonIcon) {
+          sunIcon.classList.remove('text-primary', 'font-semibold');
+          sunIcon.classList.add('text-text-dim');
+          moonIcon.classList.remove('text-text-dim');
+          moonIcon.classList.add('text-primary', 'font-semibold');
         }
-        const icon = boxToggleBtn.querySelector('.material-symbols-outlined');
-        const pulse = boxToggleBtn.querySelector('.animate-pulse, .bg-outline-variant');
-        if (boxVisible) {
-          boxToggleBtn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container text-on-primary font-body-sm text-body-sm font-semibold shadow-sm hover:bg-primary transition-all";
-          if (icon) icon.textContent = 'visibility';
-          if (pulse) {
-            pulse.className = "w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse";
-          }
-        } else {
-          boxToggleBtn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm hover:bg-surface-container transition-all";
-          if (icon) icon.textContent = 'visibility_off';
-          if (pulse) {
-            pulse.className = "w-2 h-2 rounded-full bg-outline-variant";
-          }
+      } else {
+        root.classList.remove('dark');
+        root.classList.add('light');
+        if (sunIcon && moonIcon) {
+          moonIcon.classList.remove('text-primary', 'font-semibold');
+          moonIcon.classList.add('text-text-dim');
+          sunIcon.classList.remove('text-text-dim');
+          sunIcon.classList.add('text-primary', 'font-semibold');
         }
-      });
+      }
     }
 
-    // Reset view camera rotation
-    const resetBtn = document.getElementById('reset-view-btn');
-    if (resetBtn) {
-      resetBtn.addEventListener('click', () => {
-        if (typeof window.__molViewerReset === 'function') {
-          window.__molViewerReset();
-        }
+    // Initialize from storage or system preference
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialIsDark = savedTheme ? savedTheme === 'dark' : prefersDark;
+    applyTheme(initialIsDark);
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const currentlyDark = root.classList.contains('dark');
+        const nextDark = !currentlyDark;
+        applyTheme(nextDark);
+        localStorage.setItem('portfolio-theme', nextDark ? 'dark' : 'light');
       });
     }
+  })();
+</script>
 
-    // Center view
-    const centerBtn = document.getElementById('center-cam-btn');
-    if (centerBtn) {
-      centerBtn.addEventListener('click', () => {
-        if (typeof window.__molViewerReset === 'function') {
-          window.__molViewerReset();
-        }
-      });
-    }
 
-    // Surface pill toggle visual response
-    const surfaceBtn = document.getElementById('surface-toggle-btn');
-    if (surfaceBtn) {
-      surfaceBtn.addEventListener('click', () => {
-        const dot = surfaceBtn.querySelector('.rounded-full');
-        if (dot.classList.contains('bg-primary')) {
-          dot.classList.remove('bg-primary');
-          dot.classList.add('bg-outline');
-          surfaceBtn.classList.remove('text-primary');
-          surfaceBtn.classList.add('text-on-surface-variant');
-        } else {
-          dot.classList.add('bg-primary');
-          dot.classList.remove('bg-outline');
-          surfaceBtn.classList.add('text-primary');
-          surfaceBtn.classList.remove('text-on-surface-variant');
-        }
-      });
-    }
 
-    // Ligand radio selection styling
-    const radios = document.querySelectorAll('input[name="primary_ligand"]');
-    radios.forEach(radio => {
-      radio.addEventListener('change', (e) => {
-        document.querySelectorAll('#ligand-radio-group label').forEach(label => {
-          label.classList.remove('bg-[#eff4ff]', 'border', 'border-primary/20');
-          label.classList.add('bg-surface-container-low');
-        });
-        const activeLabel = e.target.closest('label');
-        if (activeLabel) {
-          activeLabel.classList.remove('bg-surface-container-low');
-          activeLabel.classList.add('bg-[#eff4ff]', 'border', 'border-primary/20');
-        }
-      });
-    });
-  });
-</script></main></div>
-<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 overflow-y-auto hidden" id="param-modal"><div class="bg-surface-container-lowest rounded-2xl shadow-xl max-w-2xl w-full border border-surface-container-high flex flex-col my-auto max-h-[90vh] overflow-hidden"><div class="px-space-xl py-space-lg border-b border-surface-container flex items-center justify-between bg-surface-container-low/50"><div class="flex flex-col gap-0.5"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[22px]">tune</span><h2 class="font-headline-lg text-title-sm font-bold text-on-surface tracking-tight">Simulation System Parameterization</h2></div><p class="font-body-sm text-body-sm text-on-surface-variant">Configure periodic boundary solvent box, ion neutralization, and molecular mechanics force field parameters.</p></div><button class="w-8 h-8 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors" id="close-modal-x" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="p-space-xl overflow-y-auto flex flex-col gap-space-lg"><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">science</span> 1. Force Field Engine &amp; Topology</label><div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm"><label class="p-space-md rounded-xl border-2 border-primary bg-[#eff4ff] cursor-pointer flex flex-col gap-1.5 transition-all shadow-xs relative"><div class="flex items-center justify-between"><span class="font-title-sm text-body-md font-bold text-on-surface">CHARMM36m</span><span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-mono-sm text-[10px] font-bold uppercase">Recommended</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">All-atom additive force field with modified CMAP potentials for folded and intrinsically disordered domains.</p><div class="flex flex-wrap items-center gap-1 font-mono-sm text-[11px] text-primary pt-1"><span class="px-1.5 py-0.5 rounded bg-surface-container-lowest shadow-xs">Water: TIP3P-CHARMM</span><span class="px-1.5 py-0.5 rounded bg-surface-container-lowest shadow-xs">Ligand: CGenFF 4.6</span></div><input checked="" class="hidden" name="force_field" type="radio" value="charmm36m"></label><label class="p-space-md rounded-xl border border-surface-container-high bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer flex flex-col gap-1.5 transition-all"><div class="flex items-center justify-between"><span class="font-title-sm text-body-md font-medium text-on-surface">AMBER ff14SB</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Classic</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Side-chain dihedral modifications with empirical fitting to solution NMR and crystallography metrics.</p><div class="flex flex-wrap items-center gap-1 font-mono-sm text-[11px] text-on-surface-variant pt-1"><span class="px-1.5 py-0.5 rounded bg-surface-container-low">Water: TIP3P / OPC</span><span class="px-1.5 py-0.5 rounded bg-surface-container-low">Ligand: GAFF2</span></div><input class="hidden" name="force_field" type="radio" value="amber14sb"></label></div></div><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">crop_free</span> 2. Solvation Box Geometry &amp; Buffer Clearance</label><div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-md"><div class="flex flex-col gap-1.5"><span class="font-body-sm text-body-sm font-medium text-on-surface">Periodic Boundary Shape</span><div class="grid grid-cols-3 gap-1 p-1 rounded-lg bg-surface-container-lowest"><button class="py-1 px-2 rounded-md bg-primary-container text-on-primary font-body-sm text-body-sm font-medium text-center shadow-xs" type="button">Triclinic (Min Vol)</button><button class="py-1 px-2 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm text-center" type="button">Cubic</button><button class="py-1 px-2 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm text-center" type="button">Dodecahedron</button></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md items-center"><div class="flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-body-sm text-body-sm text-on-surface">Solute-to-Wall Clearance:</span><span class="font-mono-data text-mono-data text-primary font-bold" id="buffer-val">10.0 Å</span></div><input class="w-full accent-primary cursor-pointer" id="buffer-slider" max="16" min="8" step="0.5" type="range" value="10"><span class="font-mono-sm text-[11px] text-on-surface-variant">Minimum 1.0 nm distance ensures no periodic solute interaction.</span></div><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-xs flex flex-col gap-0.5 border border-surface-container-high"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Estimated System Footprint</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">78.4 × 78.4 × 78.4 Å</span><span class="font-mono-sm text-[11px] text-tertiary">~14,280 TIP3P water molecules</span></div></div></div></div><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">grain</span> 3. Ion Neutralization &amp; Physiological Salt</label><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div class="p-space-md rounded-xl bg-surface-container-lowest border border-surface-container-high flex flex-col gap-space-xs"><label class="flex items-start gap-2 cursor-pointer"><input checked="" class="mt-1 accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"><div class="flex flex-col"><span class="font-body-sm text-body-sm font-semibold text-on-surface">Auto-Neutralize Solute Net Charge</span><span class="font-mono-sm text-[11px] text-on-surface-variant">Current net charge: -4.0e → Add 4 Na⁺ counter-ions</span></div></label></div><div class="p-space-md rounded-xl bg-surface-container-lowest border border-surface-container-high flex items-center justify-between gap-space-sm"><div class="flex flex-col"><span class="font-body-sm text-body-sm font-semibold text-on-surface">Added Salt (NaCl)</span><span class="font-mono-sm text-[11px] text-on-surface-variant">Physiological target ionic strength</span></div><div class="flex items-center gap-1.5"><input class="w-20 px-2 py-1 rounded-lg bg-surface-container-low font-mono-data text-mono-data text-right font-bold text-on-surface focus:outline-none" max="1.0" min="0" step="0.01" type="number" value="0.15"><span class="font-mono-sm text-mono-sm text-on-surface-variant">M</span></div></div></div></div><div class="flex flex-col gap-space-xs"><label class="font-label-caps text-label-caps uppercase tracking-wider font-semibold text-on-surface-variant flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-primary">offline_bolt</span> 4. Long-Range Electrostatics &amp; Integrator</label><div class="grid grid-cols-3 gap-space-sm"><div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-0.5"><span class="font-mono-sm text-mono-sm text-on-surface-variant">PME Real Cutoff</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">1.2 nm (12.0 Å)</span></div><div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-0.5"><span class="font-mono-sm text-mono-sm text-on-surface-variant">LINCS Constraint</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">All H-Bonds</span></div><div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-0.5"><span class="font-mono-sm text-mono-sm text-on-surface-variant">Integration Step</span><span class="font-mono-data text-mono-data text-on-surface font-semibold">2.0 fs</span></div></div></div></div><div class="px-space-xl py-space-md border-t border-surface-container flex items-center justify-between bg-surface-container-low/50"><button class="text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm flex items-center gap-1 transition-colors" id="reset-params-btn" type="button"><span class="material-symbols-outlined text-[16px]">restart_alt</span> Reset Defaults</button><div class="flex items-center gap-space-sm"><button class="px-space-md py-2 rounded-lg bg-surface-container-lowest border border-surface-container-high hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-colors" id="cancel-param-btn" type="button">Cancel</button><button class="px-space-lg py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-body-sm text-body-sm font-semibold shadow-sm transition-all flex items-center gap-1.5" id="apply-param-btn" type="button"><span class="material-symbols-outlined text-[18px]">check</span> Apply &amp; Parametrize</button></div></div></div></div><script>document.addEventListener('DOMContentLoaded', () => { 
-  const modal = document.getElementById('param-modal'); 
-  const openBtn = document.getElementById('config-presets-btn'); 
-  const prepBtn = document.getElementById('start-prep-btn');
-  const closeX = document.getElementById('close-modal-x'); 
-  const cancelBtn = document.getElementById('cancel-param-btn'); 
-  const applyBtn = document.getElementById('apply-param-btn'); 
-  const slider = document.getElementById('buffer-slider'); 
-  const bufferVal = document.getElementById('buffer-val'); 
-  
-  const closeModal = () => { if (modal) modal.classList.add('hidden'); }; 
-  const openModal = () => { if (modal) modal.classList.remove('hidden'); }; 
-  
-  if (openBtn) openBtn.addEventListener('click', openModal); 
-  if (prepBtn) prepBtn.addEventListener('click', openModal);
-  if (closeX) closeX.addEventListener('click', closeModal); 
-  if (cancelBtn) cancelBtn.addEventListener('click', closeModal); 
-  if (applyBtn) applyBtn.addEventListener('click', closeModal); 
-  if (modal) { 
-    modal.addEventListener('click', (e) => { 
-      if (e.target === modal) closeModal(); 
-    }); 
-  } 
-  if (slider && bufferVal) { 
-    slider.addEventListener('input', (e) => { 
-      bufferVal.textContent = parseFloat(e.target.value).toFixed(1) + ' Å'; 
-    }); 
-  } 
-});</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </body></html>
